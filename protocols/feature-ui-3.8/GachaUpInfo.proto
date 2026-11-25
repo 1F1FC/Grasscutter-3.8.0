@@ -1,0 +1,8 @@
+// Native 3.8 MOCAOOOAFOD; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GachaUpInfoOuterClass";
+message GachaUpInfo {
+  uint32 item_parent_type = 4; // NPNJFILPIIM
+  repeated uint32 item_id_list = 11 [packed = true]; // NCKANIFFCEE
+}

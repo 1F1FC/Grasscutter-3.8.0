@@ -1,0 +1,11 @@
+// Native 3.8 MHJBJJAFFOC; CMDID 1396
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SceneTeamUpdateNotifyOuterClass";
+import "SceneTeamAvatar.proto";
+
+message SceneTeamUpdateNotify {
+  repeated SceneTeamAvatar scene_team_avatar_list = 6; // IGBBLOGJDDD
+  bool is_in_mp = 14; // FMGKEJCLNAK
+}

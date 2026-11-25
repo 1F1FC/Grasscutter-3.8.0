@@ -1,0 +1,9 @@
+// Native 3.8 NGFGBPKHIJB; CMDID 8965
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "StoreItemDelNotifyOuterClass";
+import "StoreType.proto";
+message StoreItemDelNotify {
+  repeated uint64 guid_list = 7 [packed = true]; // IFEAGHMADEI
+  StoreType store_type = 14; // EIMEOMJGAED
+}

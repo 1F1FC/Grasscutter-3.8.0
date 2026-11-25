@@ -1,0 +1,8 @@
+// Native 3.8 BOKHFFIHGKL; CMDID 6263
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "QuickOpenActivityRspOuterClass";
+message QuickOpenActivityRsp {
+  uint32 activity_id = 1; // FIGMPNJCEJB
+  int32 retcode = 14; // LFAMDPIJNPJ
+}

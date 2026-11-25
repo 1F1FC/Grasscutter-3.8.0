@@ -1,0 +1,57 @@
+// Integrated 3.8 schema. Native field numbers/types are preserved.
+// No proto package: existing Grasscutter descriptors reference unqualified message names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetPlayerTokenRspOuterClass";
+import "StopServerInfo.proto";
+
+// Native type EKLOJBBDOIK; native CMDID 7187
+// Semantic name candidate: GetPlayerTokenRsp
+message GetPlayerTokenRsp {
+  string OKNKADCOAHG = 1;
+  // Integration alias for JEGHNCFMECP; native byte-payload consumer at 0xb87f2a4 and 0x91f414c; reference type-role correspondence.
+  bytes security_cmd_buffer = 2;
+  // Reviewed native field name; native backing field BACGJBDHFAA
+  string account_uid = 3;
+  // Reviewed native field name; native backing field MKNILBCIFJJ
+  bool is_proficient_player = 4;
+  uint32 GPKEEPNNKKN = 5;
+  // Integration alias for KCNNEHHIAMH; unique_uint64_role_correspondence; structural inference.
+  uint64 secret_key_seed = 6;
+  bytes MEJDPCNFOFD = 7;
+  // Integration alias for HCIGKONNCEP; getter 0xb87f58c in retcode 21 branch -> timestamp conversion.
+  uint32 black_uid_end_time = 8;
+  bool OLNFKDKJMKL = 9;
+  // Reviewed native field name; native backing field JBFJCKBAJLM
+  string msg = 10;
+  // Field-name candidate; native backing field EEKAENDGHIG
+  uint32 uid = 11;
+  uint32 FBOKBLJMPMC = 12;
+  // Reviewed native field name; native backing field DEDPCBPNJAE
+  string token = 13;
+  // Field-name candidate; native backing field LFAMDPIJNPJ
+  int32 retcode = 14;
+  // Reviewed native field name; native backing field FPNNHFHNOKE
+  uint32 account_type = 15;
+  string CDBBKDEKPKL = 139;
+  repeated uint32 HAOOFADEJKL = 216 [packed = true];
+  string BPHELPCOCAN = 221;
+  // Integration alias for MFJCDJKFCNC; getter 0xb87f224 -> crypto argument x1 -> Base64 decode and RSA PKCS1 deformatter.
+  string server_rand_key = 441;
+  uint32 HCMAKBIOCDL = 563;
+  StopServerInfo OGFBJKANNLI = 622;
+  string AKOMLOBLKNB = 693;
+  bool HANJIAJMKKP = 759;
+  uint32 MAMKGDDADAG = 1101;
+  // Field-name candidate; native backing field CPADKGJMEDD
+  uint32 channel_id = 1122;
+  // Field-name candidate; native backing field CIFLGEIDOKB
+  uint32 tag = 1229;
+  string IGGOENICLCO = 1269;
+  // Integration alias for FFBGFGLNFPJ; getter 0xb87f230 -> crypto argument x2 -> Base64 signature and RSA verification at 0xb894944.
+  string sign = 1458;
+  bool JCKKGKFDKNC = 1578;
+  uint32 NPLGHGGAHHG = 1584;
+  string NHMBCMIPBEE = 1776;
+  uint32 PNCNBPIBMOO = 1943;
+}

@@ -1,0 +1,15 @@
+// Native 3.8 LEMCELLKGNM; CMDID 0
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ScenePlayerInfoOuterClass";
+import "OnlinePlayerInfo.proto";
+
+message ScenePlayerInfo {
+  OnlinePlayerInfo online_player_info = 4; // JBNELGPOGJL
+  uint32 scene_id = 5; // BEODPIGBOJB
+  uint32 uid = 8; // EEKAENDGHIG
+  string name = 9; // PELJGIPOJGM
+  bool is_connected = 12; // LGNIEPOEMHE
+  uint32 peer_id = 14; // ENNKPBIJIJH
+}

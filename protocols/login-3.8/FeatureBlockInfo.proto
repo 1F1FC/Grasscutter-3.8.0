@@ -1,0 +1,13 @@
+// Integrated 3.8 schema. Native field numbers/types are preserved.
+// No proto package: existing Grasscutter descriptors reference unqualified message names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "FeatureBlockInfoOuterClass";
+
+// Native type AFMINHAMBEG; native CMDID 0
+// Semantic name candidate: FeatureBlockInfo
+message FeatureBlockInfo {
+  uint32 CALKOHLHOKE = 1;
+  // Field-name candidate; native backing field NDHPLOOOEBE
+  uint32 end_time = 2;
+}

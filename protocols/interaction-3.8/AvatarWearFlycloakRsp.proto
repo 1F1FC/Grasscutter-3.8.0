@@ -1,0 +1,9 @@
+// Native 3.8 DILHIDLBPKI; CMDID 27098
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "AvatarWearFlycloakRspOuterClass";
+message AvatarWearFlycloakRsp {
+  int32 retcode = 10; // LFAMDPIJNPJ
+  uint64 avatar_guid = 14; // PLCHFENJKDM
+  uint32 flycloak_id = 15; // OIPCGIMPNFC
+}

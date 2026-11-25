@@ -1,0 +1,9 @@
+// Native 3.8 JCJDNHGIEKO; CMDID 29936
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetPlayerBirthdayRspOuterClass";
+import "Birthday.proto";
+message SetPlayerBirthdayRsp {
+  int32 retcode = 1; // LFAMDPIJNPJ
+  Birthday birthday = 4; // NHMBCMIPBEE
+}

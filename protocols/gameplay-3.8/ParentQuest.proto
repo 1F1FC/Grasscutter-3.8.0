@@ -1,0 +1,21 @@
+// Native 3.8 EDHMGJAANIB; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ParentQuestOuterClass";
+import "ChildQuest.proto";
+import "InferencePageInfo.proto";
+import "ParentQuestRandomInfo.proto";
+message ParentQuest {
+  uint32 accept_time = 1; // FOOPCBGGIPM
+  repeated ChildQuest child_quest_list = 2 [packed = false]; // DCDFMKIMEMP
+  map<uint32,uint32> time_var_map = 4; // KGENGNIAFLG
+  uint64 video_key = 6; // BDGIDHABEOP
+  repeated InferencePageInfo inference_page_list = 7 [packed = false]; // ACIGEAIEBCD
+  uint32 parent_quest_id = 9; // EFHFGCJHFHM
+  bool is_finished = 10; // AIIFBGDANBF
+  uint32 parent_quest_state = 11; // MCKDJFHHMJG
+  repeated int32 quest_var = 12 [packed = true]; // PODKIAKELJC
+  bool is_random = 13; // DOHOHKPACDD
+  ParentQuestRandomInfo random_info = 14; // KDMMKBPKDNG
+  uint32 quest_var_seq = 15; // ENJNGDDEADC
+}

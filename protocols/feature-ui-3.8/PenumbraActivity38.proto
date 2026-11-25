@@ -1,0 +1,74 @@
+// Native 3.8 detail graph; all tags verified by reader/writer agreement.
+// Unresolved semantic names are retained rather than guessed.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PenumbraActivity38Proto";
+import "Vector.proto";
+
+message NativeKCKOPKHPEKJ {
+  NativePLANJADPMIJ fibfknnedln = 4; // FIBFKNNEDLN
+  NativeMGCFGAHDOMJ bmbklldojhp = 9; // BMBKLLDOJHP
+  NativePIOOFPPFDAC mmgkcpjglff = 10; // MMGKCPJGLFF
+  NativeAAAFBEEOKPF pkjfhbaenlk = 13; // PKJFHBAENLK
+  NativeCIHNABDMLFO eacippfjbbl = 15; // EACIPPFJBBL
+}
+
+message NativeAAAFBEEOKPF {
+  repeated NativeHAGHBOHLJLL mjmbhdeeglo = 5 [packed = false]; // MJMBHDEEGLO
+  repeated uint32 pngndnkgmfn = 6 [packed = true]; // PNGNDNKGMFN
+  bool cmmfkcjpilm = 9; // CMMFKCJPILM
+  bool cladigmiaaa = 12; // CLADIGMIAAA
+}
+
+message NativeHAGHBOHLJLL {
+  uint32 mnclfommene = 1; // MNCLFOMMENE
+  Vector jhlfppjepag = 3; // JHLFPPJEPAG
+  uint32 aljhfkcpmem = 8; // ALJHFKCPMEM
+  uint32 cbobghpbaoi = 13; // CBOBGHPBAOI
+  uint32 ccgnenapeao = 14; // CCGNENAPEAO
+}
+
+message NativeCIHNABDMLFO {
+  repeated NativeOOIBDHMBDHM idjanihpcdh = 12 [packed = false]; // IDJANIHPCDH
+}
+
+message NativeOOIBDHMBDHM {
+  uint32 hcbeoogggop = 2; // HCBEOOGGGOP
+  bool afmjblhpjja = 4; // AFMJBLHPJJA
+  bool npfhodihlnf = 7; // NPFHODIHLNF
+  uint32 kaecefijgcm = 15; // KAECEFIJGCM
+}
+
+message NativePIOOFPPFDAC {
+  repeated NativeEFMODKKMJHO ijmhndeljdi = 7 [packed = false]; // IJMHNDELJDI
+}
+
+message NativeEFMODKKMJHO {
+  uint32 kaecefijgcm = 2; // KAECEFIJGCM
+  bool npfhodihlnf = 3; // NPFHODIHLNF
+  uint32 debdfcegldd = 4; // DEBDFCEGLDD
+  bool afmjblhpjja = 7; // AFMJBLHPJJA
+  uint32 hcbeoogggop = 13; // HCBEOOGGGOP
+}
+
+message NativePLANJADPMIJ {
+  repeated NativeMKFIBCCAGDO pihcdobofem = 9 [packed = false]; // PIHCDOBOFEM
+}
+
+message NativeMKFIBCCAGDO {
+  bool afmjblhpjja = 3; // AFMJBLHPJJA
+  uint32 kiameffkhbc = 5; // KIAMEFFKHBC
+  bool npfhodihlnf = 9; // NPFHODIHLNF
+  uint32 kaecefijgcm = 13; // KAECEFIJGCM
+}
+
+message NativeMGCFGAHDOMJ {
+  repeated NativeNGJNMAFDIPG pihcdobofem = 9 [packed = false]; // PIHCDOBOFEM
+}
+
+message NativeNGJNMAFDIPG {
+  uint32 kaecefijgcm = 3; // KAECEFIJGCM
+  uint32 ifgaagngaoj = 4; // IFGAAGNGAOJ
+  bool afmjblhpjja = 11; // AFMJBLHPJJA
+  bool npfhodihlnf = 13; // NPFHODIHLNF
+}

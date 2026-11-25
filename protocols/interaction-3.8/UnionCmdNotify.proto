@@ -1,0 +1,8 @@
+// Native 3.8 MBPCDKIFNEG; CMDID 1997
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "UnionCmdNotifyOuterClass";
+import "UnionCmd.proto";
+message UnionCmdNotify {
+  repeated UnionCmd cmd_list = 7 [packed = false]; // MBJCIDIMKCP
+}

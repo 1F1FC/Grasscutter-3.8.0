@@ -1,0 +1,15 @@
+// Integrated 3.8 schema. Native field numbers/types are preserved.
+// No proto package: existing Grasscutter descriptors reference unqualified message names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "BlockInfoOuterClass";
+
+// Native type PENKBFPICAA; native CMDID 0
+// Semantic name candidate: BlockInfo
+message BlockInfo {
+  // Field-name candidate; native backing field PBACLEGFACO
+  uint32 block_id = 1;
+  uint32 PNOPGOHONCM = 2;
+  bytes ONDKDLDEHNI = 3;
+  bool OOMPOAGDMCJ = 4;
+}

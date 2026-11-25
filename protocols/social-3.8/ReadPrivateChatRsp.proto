@@ -1,0 +1,9 @@
+// Native 3.8 HLCDMBEHJFB; CMDID 20800
+// Optional fields without reviewed semantics retain native names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ReadPrivateChatRspOuterClass";
+
+message ReadPrivateChatRsp {
+  int32 retcode = 4; // LFAMDPIJNPJ
+}

@@ -1,0 +1,8 @@
+// Native 3.8 JDLIGLFDHLE; CMDID 26759
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "TakeoffEquipReqOuterClass";
+message TakeoffEquipReq {
+  uint64 avatar_guid = 2; // PLCHFENJKDM
+  uint32 slot = 10; // BFLBFELJAFG
+}

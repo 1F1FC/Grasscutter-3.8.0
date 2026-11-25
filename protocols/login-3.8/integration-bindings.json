@@ -1,0 +1,80 @@
+{
+  "scope": "Only the 11 supplied login messages and dependencies. Other gameplay protocols remain upstream baseline.",
+  "descriptor_namespace": "Unqualified protobuf message names to match existing Grasscutter descriptors; java_package remains emu.grasscutter.net.proto.",
+  "aliases": [
+    {
+      "message": "GetPlayerTokenRsp",
+      "native_field": "KCNNEHHIAMH",
+      "alias": "secret_key_seed",
+      "tag": 6,
+      "protobuf_type": "uint64",
+      "evidence": "unique_uint64_role_correspondence; structural inference"
+    },
+    {
+      "message": "GetPlayerTokenRsp",
+      "native_field": "JEGHNCFMECP",
+      "alias": "security_cmd_buffer",
+      "tag": 2,
+      "protobuf_type": "bytes",
+      "evidence": "native byte-payload consumer at 0xb87f2a4 and 0x91f414c; reference type-role correspondence"
+    },
+    {
+      "message": "GetPlayerTokenRsp",
+      "native_field": "MFJCDJKFCNC",
+      "alias": "server_rand_key",
+      "tag": 441,
+      "protobuf_type": "string",
+      "evidence": "getter 0xb87f224 -> crypto argument x1 -> Base64 decode and RSA PKCS1 deformatter"
+    },
+    {
+      "message": "GetPlayerTokenRsp",
+      "native_field": "FFBGFGLNFPJ",
+      "alias": "sign",
+      "tag": 1458,
+      "protobuf_type": "string",
+      "evidence": "getter 0xb87f230 -> crypto argument x2 -> Base64 signature and RSA verification at 0xb894944"
+    },
+    {
+      "message": "GetPlayerTokenRsp",
+      "native_field": "HCIGKONNCEP",
+      "alias": "black_uid_end_time",
+      "tag": 8,
+      "protobuf_type": "uint32",
+      "evidence": "getter 0xb87f58c in retcode 21 branch -> timestamp conversion"
+    },
+    {
+      "message": "StopServerInfo",
+      "native_field": "LDCMDLKDLEI",
+      "alias": "stop_begin_time",
+      "tag": 1,
+      "protobuf_type": "uint32",
+      "evidence": "unchanged four-field dispatch layout; compatibility name"
+    },
+    {
+      "message": "StopServerInfo",
+      "native_field": "CGIJFLNBBOJ",
+      "alias": "stop_end_time",
+      "tag": 2,
+      "protobuf_type": "uint32",
+      "evidence": "unchanged four-field dispatch layout; compatibility name"
+    },
+    {
+      "message": "StopServerInfo",
+      "native_field": "HGMFLNCOOEC",
+      "alias": "url",
+      "tag": 3,
+      "protobuf_type": "string",
+      "evidence": "unchanged four-field dispatch layout; compatibility name"
+    },
+    {
+      "message": "StopServerInfo",
+      "native_field": "NHCJJLICIPH",
+      "alias": "content_msg",
+      "tag": 4,
+      "protobuf_type": "string",
+      "evidence": "unchanged four-field dispatch layout; compatibility name"
+    }
+  ],
+  "legacy_optional_metadata": "Unmapped 3.7-only response metadata is not emitted under guessed 3.8 tags. Authentication, RSA seed/signature exchange and token checks remain enabled.",
+  "live_client_login_verified": false
+}

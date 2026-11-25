@@ -1,0 +1,18 @@
+// Native 3.8 MHHLNIDJLDC; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ShopOuterClass";
+import "ShopCardProduct.proto";
+import "ShopConcertProduct.proto";
+import "ShopGoods.proto";
+import "ShopMcoinProduct.proto";
+message Shop {
+  uint32 shop_type = 1; // IOGFPGBOBOC
+  uint32 city_reputation_level = 2; // LIOODELMCBF
+  repeated ShopConcertProduct concert_product_list = 3 [packed = false]; // PCEJJBHOKCJ
+  uint32 next_refresh_time = 4; // JFILPGFEMDK
+  uint32 city_id = 7; // EPKMKDFNKNN
+  repeated ShopGoods goods_list = 9 [packed = false]; // BBLCJMPMHCF
+  repeated ShopCardProduct card_product_list = 14 [packed = false]; // KCNMODKKAKE
+  repeated ShopMcoinProduct mcoin_product_list = 15 [packed = false]; // GDPPPOEKNCF
+}

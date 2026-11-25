@@ -1,0 +1,11 @@
+// Native 3.8 HPINPCGGCKE; CMDID 22294
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "AvatarTeamUpdateNotifyOuterClass";
+import "AvatarTeam.proto";
+
+message AvatarTeamUpdateNotify {
+  repeated uint64 temp_avatar_guid_list = 1 [packed = true]; // LMMCPMMGJAJ
+  map<uint32,AvatarTeam> avatar_team_map = 4; // KBFNBNGGCBM
+}

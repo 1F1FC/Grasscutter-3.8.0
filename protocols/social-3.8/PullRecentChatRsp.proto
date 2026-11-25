@@ -1,0 +1,11 @@
+// Native 3.8 BNMKEIEMGOA; CMDID 25177
+// Optional fields without reviewed semantics retain native names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PullRecentChatRspOuterClass";
+import "ChatInfo.proto";
+
+message PullRecentChatRsp {
+  repeated ChatInfo chat_info = 2 [packed = false]; // IGCDEJDAAFL
+  int32 retcode = 8; // LFAMDPIJNPJ
+}

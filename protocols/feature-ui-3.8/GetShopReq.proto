@@ -1,0 +1,7 @@
+// Native 3.8 NBMDIDGFLOA; CMDID 6437
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetShopReqOuterClass";
+message GetShopReq {
+  uint32 shop_type = 8; // IOGFPGBOBOC
+}

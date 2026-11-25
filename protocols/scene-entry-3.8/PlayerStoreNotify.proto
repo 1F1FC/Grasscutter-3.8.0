@@ -1,0 +1,13 @@
+// Native 3.8 HILAGDNCPDA; CMDID 9527
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PlayerStoreNotifyOuterClass";
+import "Item.proto";
+import "StoreType.proto";
+
+message PlayerStoreNotify {
+  StoreType store_type = 6; // EIMEOMJGAED
+  repeated Item item_list = 9 [packed = false]; // AHMOHFDOFNO
+  uint32 weight_limit = 12; // PENKLDOHMIB
+}

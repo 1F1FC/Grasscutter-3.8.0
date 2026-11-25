@@ -1,0 +1,10 @@
+// Native 3.8 NGGCJMMNGFK; CMDID 3421
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SceneInitFinishRspOuterClass";
+
+message SceneInitFinishRsp {
+  int32 retcode = 9; // LFAMDPIJNPJ
+  uint32 enter_scene_token = 10; // CCECMDAGENP
+}

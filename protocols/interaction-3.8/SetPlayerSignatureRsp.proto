@@ -1,0 +1,8 @@
+// Native 3.8 BIMDGBAFEKN; CMDID 22410
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetPlayerSignatureRspOuterClass";
+message SetPlayerSignatureRsp {
+  string signature = 1; // MLJJFOAMEGL
+  int32 retcode = 10; // LFAMDPIJNPJ
+}

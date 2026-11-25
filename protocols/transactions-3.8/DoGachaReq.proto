@@ -1,0 +1,11 @@
+// Native 3.8 CNFNCKNFLGK; CMDID 21900
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "DoGachaReqOuterClass";
+message DoGachaReq {
+  uint32 gacha_type = 3; // LPOICMLONNH
+  uint32 gacha_schedule_id = 8; // ABEFKOKJHBJ
+  uint32 gacha_times = 9; // IKFLBKJAOGA
+  uint32 gacha_random = 11; // HFMCAODDCGP
+  string gacha_tag = 15; // JNFJAHCLEPC
+}

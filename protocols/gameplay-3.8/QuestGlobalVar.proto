@@ -1,0 +1,8 @@
+// Native 3.8 HFMNHLFDEPJ; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "QuestGlobalVarOuterClass";
+message QuestGlobalVar {
+  int32 value = 10; // DNEEGGFCLGO
+  uint32 key = 15; // KKELPGNHEPF
+}

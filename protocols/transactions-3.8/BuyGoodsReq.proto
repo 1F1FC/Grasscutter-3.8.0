@@ -1,0 +1,10 @@
+// Native 3.8 IKEKPDJAPGF; CMDID 6369
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "BuyGoodsReqOuterClass";
+import "ShopGoods.proto";
+message BuyGoodsReq {
+  uint32 buy_count = 5; // MINJEICDKLJ
+  ShopGoods goods = 6; // FNELOMOHPJO
+  uint32 shop_type = 11; // IOGFPGBOBOC
+}

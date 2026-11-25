@@ -1,0 +1,9 @@
+// Native 3.8 JPECFNBPKDF; CMDID 26048
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "TakeoffEquipRspOuterClass";
+message TakeoffEquipRsp {
+  uint32 slot = 6; // BFLBFELJAFG
+  uint64 avatar_guid = 7; // PLCHFENJKDM
+  int32 retcode = 15; // LFAMDPIJNPJ
+}

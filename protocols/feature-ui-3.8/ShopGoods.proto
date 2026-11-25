@@ -1,0 +1,27 @@
+// Native 3.8 INFGGEFILGE; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ShopGoodsOuterClass";
+import "ItemParam.proto";
+message ShopGoods {
+  repeated ItemParam cost_item_list = 1 [packed = false]; // GABCKNJDNMA
+  uint32 mcoin = 2; // HHLDICLFILM
+  uint32 end_time = 3; // NDHPLOOOEBE
+  uint32 buy_limit = 4; // KAONEIJPJOA
+  uint32 begin_time = 5; // CBPHDOJOPPC
+  ItemParam goods_item = 6; // EIPBMGJBLAM
+  uint32 bought_num = 7; // FKKADPBNANA
+  uint32 MFOGDKILJMG = 8; // MFOGDKILJMG
+  repeated uint32 pre_goods_id_list = 9 [packed = true]; // KNODHAIAKOE
+  uint32 hcoin = 10; // JDCDBOEEHFD
+  uint32 scoin = 11; // BPBKJOOCJHF
+  uint32 goods_id = 12; // JIIDCLGDNHJ
+  uint32 max_level = 13; // PJHONJHOMFO
+  uint32 next_refresh_time = 14; // JFILPGFEMDK
+  uint32 min_level = 15; // IOCLCCCJOFN
+  uint32 CNLEMFKJCGL = 121; // CNLEMFKJCGL
+  uint32 LIKELFBCCGO = 1110; // LIKELFBCCGO
+  uint32 OPEIAMOJINC = 1326; // OPEIAMOJINC
+  uint32 GCBPKKHGGFB = 1575; // GCBPKKHGGFB
+  uint32 NOHDOGJCAGG = 1999; // NOHDOGJCAGG
+}

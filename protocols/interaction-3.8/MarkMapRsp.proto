@@ -1,0 +1,9 @@
+// Native 3.8 KCONMFJHHKK; CMDID 3461
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "MarkMapRspOuterClass";
+import "MapMarkPoint.proto";
+message MarkMapRsp {
+  repeated MapMarkPoint mark_list = 2 [packed = false]; // MJMBHDEEGLO
+  int32 retcode = 3; // LFAMDPIJNPJ
+}

@@ -1,0 +1,13 @@
+// Native 3.8 AMHEHAGKEDG; CMDID 26401
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SceneEntityAppearNotifyOuterClass";
+import "SceneEntityInfo.proto";
+import "VisionType.proto";
+
+message SceneEntityAppearNotify {
+  VisionType appear_type = 1; // MIPMNGJLBLN
+  uint32 param = 11; // MKOFGMFBKPD
+  repeated SceneEntityInfo entity_list = 15; // LOMAKNKBIAI
+}

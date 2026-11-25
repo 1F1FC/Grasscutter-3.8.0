@@ -1,0 +1,13 @@
+// Native 3.8 EMPPBBPFHCL; CMDID 27463
+// Optional fields without reviewed semantics retain native names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PrivateChatReqOuterClass";
+
+message PrivateChatReq {
+  uint32 target_uid = 11; // JBMAHHKPGEG
+  oneof content {
+    string text = 3; // Text
+    uint32 icon = 15; // Icon
+  }
+}

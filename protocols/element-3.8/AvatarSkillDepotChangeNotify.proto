@@ -1,0 +1,16 @@
+// Native 3.8 ENBEJOCNOMG; CMDID 21415
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "AvatarSkillDepotChangeNotifyOuterClass";
+
+message AvatarSkillDepotChangeNotify {
+  uint32 entity_id = 1; // OOCHGFDKOBG
+  map<uint32,uint32> skill_level_map = 2; // PCEABEECBLL
+  repeated uint32 proud_skill_list = 3 [packed = true]; // JANHJJGAIOB
+  uint32 core_proud_skill_level = 4; // JJGCCMJPIGF
+  uint64 avatar_guid = 7; // PLCHFENJKDM
+  map<uint32,uint32> proud_skill_extra_level_map = 9; // LJIPPGPBIAD
+  uint32 skill_depot_id = 10; // GHLANJNAFJB
+  repeated uint32 talent_id_list = 11 [packed = true]; // OIIGONAPOPB
+}

@@ -1,0 +1,9 @@
+// Native 3.8 AMKBJJKFAKD; CMDID 9853
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "CreateVehicleRspOuterClass";
+message CreateVehicleRsp {
+  uint32 entity_id = 1; // OOCHGFDKOBG
+  uint32 vehicle_id = 2; // GDHGMGFNLNF
+  int32 retcode = 11; // LFAMDPIJNPJ
+}

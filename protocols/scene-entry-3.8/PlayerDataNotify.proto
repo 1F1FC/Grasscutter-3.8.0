@@ -1,0 +1,14 @@
+// Native 3.8 PAFKAIFBANO; CMDID 1368
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PlayerDataNotifyOuterClass";
+import "PropValue.proto";
+
+message PlayerDataNotify {
+  string nick_name = 3; // MEAKDFJNGPF
+  bool is_first_login_today = 4; // IKPADDGOGPM
+  uint64 server_time = 5; // MDMMDGENHGL
+  uint32 region_id = 6; // FILMBJNHMOI
+  map<uint32,PropValue> prop_map = 9; // HEACPNLGJEK
+}

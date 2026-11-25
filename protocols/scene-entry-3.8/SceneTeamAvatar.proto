@@ -1,0 +1,30 @@
+// Native 3.8 DAGGLOOFBDC; CMDID 0
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SceneTeamAvatarOuterClass";
+import "AbilityControlBlock.proto";
+import "AbilitySyncStateInfo.proto";
+import "AvatarInfo.proto";
+import "SceneAvatarInfo.proto";
+import "SceneEntityInfo.proto";
+import "ServerBuff.proto";
+
+message SceneTeamAvatar {
+  AvatarInfo avatar_info = 1; // PNFEJBBKOCA
+  repeated ServerBuff server_buff_list = 2 [packed = false]; // KKJNFCBAGAB
+  AbilitySyncStateInfo CDAIEJOFOIK = 3; // CDAIEJOFOIK
+  uint32 entity_id = 4; // OOCHGFDKOBG
+  uint32 weapon_entity_id = 5; // AHGPDNBCGFM
+  uint32 scene_id = 6; // BEODPIGBOJB
+  SceneAvatarInfo scene_avatar_info = 7; // FPJNCGFHOEJ
+  uint32 player_uid = 8; // FCJPNLFJOBN
+  bool BGAMAKJEDBD = 9; // BGAMAKJEDBD
+  AbilitySyncStateInfo HMEMIDKLDMG = 10; // HMEMIDKLDMG
+  uint64 weapon_guid = 11; // DNLMNJGBIPP
+  AbilityControlBlock ability_control_block = 12; // ECBJHMEPHCC
+  bool ENCEFJLMNLA = 13; // ENCEFJLMNLA
+  SceneEntityInfo scene_entity_info = 14; // DDGGEIFBBOC
+  uint64 avatar_guid = 15; // PLCHFENJKDM
+  bool BDEEKPADCNG = 1504; // BDEEKPADCNG
+}

@@ -1,0 +1,9 @@
+// Native 3.8 PLPCHCIADNP; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ChildQuestOuterClass";
+message ChildQuest {
+  uint32 state = 4; // ODNDMKCEKED
+  uint32 quest_id = 6; // HBNMJPKBOLN
+  uint32 quest_config_id = 12; // PHJCGLLBNKD
+}

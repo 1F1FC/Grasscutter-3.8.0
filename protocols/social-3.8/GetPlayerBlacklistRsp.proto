@@ -1,0 +1,11 @@
+// Native 3.8 LLENHPBJNJO; CMDID 20866
+// Optional fields without reviewed semantics retain native names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetPlayerBlacklistRspOuterClass";
+import "FriendBrief.proto";
+
+message GetPlayerBlacklistRsp {
+  repeated FriendBrief blacklist = 6 [packed = false]; // CGHDIOGKLDN
+  int32 retcode = 8; // LFAMDPIJNPJ
+}

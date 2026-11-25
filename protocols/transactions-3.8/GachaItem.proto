@@ -1,0 +1,13 @@
+// Native 3.8 DMKMPHFGDGD; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GachaItemOuterClass";
+import "GachaTransferItem.proto";
+import "ItemParam.proto";
+message GachaItem {
+  repeated ItemParam token_item_list = 7 [packed = false]; // FIJKGAPOIDH
+  repeated GachaTransferItem transfer_items = 8 [packed = false]; // LADKKIGKKMH
+  bool is_gacha_item_new = 9; // HINJNHOAIGI
+  ItemParam gacha_item = 11; // HFKOGKAIKJK
+  bool is_flash_card = 12; // CAFHCDLFFKH
+}

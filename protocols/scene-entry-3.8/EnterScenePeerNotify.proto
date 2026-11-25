@@ -1,0 +1,12 @@
+// Native 3.8 OJLCJFHHPOK; CMDID 23361
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "EnterScenePeerNotifyOuterClass";
+
+message EnterScenePeerNotify {
+  uint32 dest_scene_id = 1; // IPKDABHJAPI
+  uint32 peer_id = 3; // ENNKPBIJIJH
+  uint32 enter_scene_token = 9; // CCECMDAGENP
+  uint32 host_peer_id = 10; // CBGCDKAELPE
+}

@@ -1,0 +1,9 @@
+// Native 3.8 PPPFPCKCCIG; CMDID 7683
+// Optional fields without reviewed semantics retain native names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetPlayerSocialDetailReqOuterClass";
+
+message GetPlayerSocialDetailReq {
+  uint32 uid = 11; // EEKAENDGHIG
+}

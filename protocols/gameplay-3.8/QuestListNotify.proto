@@ -1,0 +1,8 @@
+// Native 3.8 NPIECPAFMLF; CMDID 766
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "QuestListNotifyOuterClass";
+import "Quest.proto";
+message QuestListNotify {
+  repeated Quest quest_list = 15 [packed = false]; // JBNFIFGKAME
+}

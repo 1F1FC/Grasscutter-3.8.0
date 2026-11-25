@@ -1,0 +1,13 @@
+// Native 3.8 OOINJEACLDN; CMDID 25155
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetGachaInfoRspOuterClass";
+import "GachaInfo.proto";
+message GetGachaInfoRsp {
+  repeated GachaInfo gacha_info_list = 2 [packed = false]; // KHJKHPILFHB
+  bool BDIPKMEMMNK = 3; // BDIPKMEMMNK
+  uint32 gacha_random = 4; // HFMCAODDCGP
+  bool EAEPFONDIBL = 8; // EAEPFONDIBL
+  uint32 daily_gacha_times = 9; // CFJNDIBOEIB
+  int32 retcode = 15; // LFAMDPIJNPJ
+}

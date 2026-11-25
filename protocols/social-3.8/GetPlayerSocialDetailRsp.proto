@@ -1,0 +1,11 @@
+// Native 3.8 CFKGBOLEJCB; CMDID 7962
+// Optional fields without reviewed semantics retain native names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetPlayerSocialDetailRspOuterClass";
+import "SocialDetail.proto";
+
+message GetPlayerSocialDetailRsp {
+  SocialDetail detail_data = 9; // JPBNAGHNCAI
+  int32 retcode = 11; // LFAMDPIJNPJ
+}

@@ -1,0 +1,8 @@
+// Native 3.8 HLCLHAOKNBC; CMDID 5642
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "FinishedParentQuestUpdateNotifyOuterClass";
+import "ParentQuest.proto";
+message FinishedParentQuestUpdateNotify {
+  repeated ParentQuest parent_quest_list = 12 [packed = false]; // EBPIKCNPKPC
+}

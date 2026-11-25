@@ -1,0 +1,7 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "DoSetPlayerBornDataNotifyOuterClass";
+
+// Native KIDHOAPBPLE, CMDID 8641. The native message has no instance fields.
+// The client handles it alongside EKGGHNAMOFN's born-data response.
+message DoSetPlayerBornDataNotify {}

@@ -1,0 +1,10 @@
+// Native 3.8 ELKNANLFDJF; CMDID 25590
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "NpcTalkRspOuterClass";
+message NpcTalkRsp {
+  uint32 cur_talk_id = 3; // MBDMBLNNNAG
+  uint32 entity_id = 4; // OOCHGFDKOBG
+  uint32 npc_entity_id = 8; // JLGACOIFELC
+  int32 retcode = 9; // LFAMDPIJNPJ
+}

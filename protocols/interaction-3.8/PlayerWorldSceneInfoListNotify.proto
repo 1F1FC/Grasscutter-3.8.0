@@ -1,0 +1,8 @@
+// Native 3.8 IANPICFGGFF; CMDID 26688
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PlayerWorldSceneInfoListNotifyOuterClass";
+import "PlayerWorldSceneInfo.proto";
+message PlayerWorldSceneInfoListNotify {
+  repeated PlayerWorldSceneInfo info_list = 1 [packed = false]; // NGGBMPGABIM
+}

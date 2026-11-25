@@ -1,0 +1,11 @@
+// Native 3.8 JIBCCLBEFFF; CMDID 981
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "MarkMapReqOuterClass";
+import "MapMarkPoint.proto";
+message MarkMapReq {
+  enum Operation { OPERATION_ADD = 0; OPERATION_MOD = 1; OPERATION_DEL = 2; OPERATION_GET = 3; }
+  MapMarkPoint mark = 3; // DLCDDCEMKOK
+  Operation op = 12; // GFAKDDKCFIA
+  MapMarkPoint old = 14; // JEOAGHAMGKI
+}

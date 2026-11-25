@@ -1,0 +1,11 @@
+// Native 3.8 PEBGFFNEGEE; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ActivityScheduleInfoOuterClass";
+message ActivityScheduleInfo {
+  uint32 begin_time = 3; // CBPHDOJOPPC
+  uint32 activity_id = 7; // FIGMPNJCEJB
+  uint32 schedule_id = 9; // DCNNOADMNLH
+  bool is_open = 11; // AFMJBLHPJJA
+  uint32 end_time = 12; // NDHPLOOOEBE
+}

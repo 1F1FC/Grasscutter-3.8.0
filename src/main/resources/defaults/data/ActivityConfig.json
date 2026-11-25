@@ -1,0 +1,52 @@
+[
+  {
+    "activityId": 2023,
+    "activityType": 3800,
+    "scheduleId": 2023001,
+    "quickOpenMainQuestId": 40112,
+    "fixedOpenDay": 8,
+    "meetCondList": [],
+    "beginTime": "1900-05-01T00:00:00Z",
+    "endTime": "2999-05-01T23:59:59Z"
+  },
+  {
+    "activityId": 5141,
+    "activityType": 3202,
+    "scheduleId": 5141001,
+    "meetCondList": [],
+    "beginTime": "1900-05-01T00:00:00Z",
+    "endTime": "2999-05-01T23:59:59Z"
+  },
+  {
+    "activityId": 5142,
+    "activityType": 3802,
+    "scheduleId": 5142001,
+    "meetCondList": [],
+    "beginTime": "1900-05-01T00:00:00Z",
+    "endTime": "2999-05-01T23:59:59Z"
+  },
+  {
+    "activityId": 5145,
+    "activityType": 1405,
+    "scheduleId": 5145001,
+    "meetCondList": [],
+    "beginTime": "1900-05-01T00:00:00Z",
+    "endTime": "2999-05-01T23:59:59Z"
+  },
+  {
+    "activityId": 5148,
+    "activityType": 3803,
+    "scheduleId": 5148001,
+    "meetCondList": [],
+    "beginTime": "1900-05-01T00:00:00Z",
+    "endTime": "2999-05-01T23:59:59Z"
+  },
+  {
+    "activityId": 5119,
+    "activityType": 3404,
+    "scheduleId": 5119001,
+    "meetCondList": [],
+    "beginTime": "1900-05-01T00:00:00Z",
+    "endTime": "2999-05-01T23:59:59Z"
+  }
+]

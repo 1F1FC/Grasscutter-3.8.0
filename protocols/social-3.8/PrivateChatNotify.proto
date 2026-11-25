@@ -1,0 +1,10 @@
+// Native 3.8 HHKALKCKGMH; CMDID 23473
+// Optional fields without reviewed semantics retain native names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PrivateChatNotifyOuterClass";
+import "ChatInfo.proto";
+
+message PrivateChatNotify {
+  ChatInfo chat_info = 11; // IGCDEJDAAFL
+}

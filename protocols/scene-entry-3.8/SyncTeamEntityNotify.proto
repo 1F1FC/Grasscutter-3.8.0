@@ -1,0 +1,11 @@
+// Native 3.8 IDLDEKLKLLA; CMDID 1728
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SyncTeamEntityNotifyOuterClass";
+import "TeamEntityInfo.proto";
+
+message SyncTeamEntityNotify {
+  repeated TeamEntityInfo team_entity_info_list = 1 [packed = false]; // DMMGABHLIDG
+  uint32 scene_id = 2; // BEODPIGBOJB
+}

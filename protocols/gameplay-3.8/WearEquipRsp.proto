@@ -1,0 +1,9 @@
+// Native 3.8 JIMIDNLJFIG; CMDID 24448
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "WearEquipRspOuterClass";
+message WearEquipRsp {
+  uint64 avatar_guid = 6; // PLCHFENJKDM
+  uint64 equip_guid = 7; // FKGHEGFJECG
+  int32 retcode = 12; // LFAMDPIJNPJ
+}

@@ -1,0 +1,21 @@
+// Native 3.8 PEGNHHCKDBP; CMDID 23419
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetScenePointRspOuterClass";
+
+message GetScenePointRsp {
+  uint32 belong_uid = 2; // HGIFHPNKHCE
+  bool GPMHJGJLAFH = 3; // DPMPFLKIBJI
+  repeated uint32 locked_point_list = 5 [packed = true]; // JFBODAEOCON
+  repeated uint32 unhide_point_list = 6 [packed = true]; // DJCDCBNOLBN
+  int32 retcode = 7; // LFAMDPIJNPJ
+  repeated uint32 GHMCOJIEMFF = 8 [packed = true]; // GHMCOJIEMFF
+  uint32 scene_id = 9; // BEODPIGBOJB
+  repeated uint32 unlocked_point_list = 10 [packed = true]; // COEBBBGIIGC
+  repeated uint32 OLAAHOHBOAL = 11 [packed = true]; // OLAAHOHBOAL
+  repeated uint32 FBPEFILKAHK = 12 [packed = true]; // FBPEFILKAHK
+  repeated uint32 CAMEILKHMHM = 13 [packed = true]; // CAMEILKHMHM
+  repeated uint32 DPPKDHMFJLG = 14 [packed = true]; // DPPKDHMFJLG
+  repeated uint32 hide_point_list = 15 [packed = true]; // BMCFOHEEDKK
+}

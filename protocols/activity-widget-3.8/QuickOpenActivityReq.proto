@@ -1,0 +1,7 @@
+// Native 3.8 CHMHMNOAOIN; CMDID 6761
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "QuickOpenActivityReqOuterClass";
+message QuickOpenActivityReq {
+  uint32 activity_id = 1; // FIGMPNJCEJB
+}

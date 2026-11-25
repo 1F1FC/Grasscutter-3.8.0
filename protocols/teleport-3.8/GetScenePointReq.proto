@@ -1,0 +1,11 @@
+// Native 3.8 AANBCFOCHEP; CMDID 29499
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetScenePointReqOuterClass";
+
+message GetScenePointReq {
+  uint32 scene_id = 1; // BEODPIGBOJB
+  bool GPMHJGJLAFH = 6; // DPMPFLKIBJI
+  uint32 belong_uid = 13; // HGIFHPNKHCE
+}

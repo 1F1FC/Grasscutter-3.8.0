@@ -1,0 +1,8 @@
+// Native 3.8 OFAMJLKHGAN; CMDID 3647
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetShopmallDataRspOuterClass";
+message GetShopmallDataRsp {
+  int32 retcode = 2; // LFAMDPIJNPJ
+  repeated uint32 shop_type_list = 9 [packed = true]; // DFFGOOJMDKK
+}

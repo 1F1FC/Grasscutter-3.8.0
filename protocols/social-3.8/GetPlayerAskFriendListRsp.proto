@@ -1,0 +1,11 @@
+// Native 3.8 ELFKLCBHCPN; CMDID 28299
+// Optional fields without reviewed semantics retain native names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetPlayerAskFriendListRspOuterClass";
+import "FriendBrief.proto";
+
+message GetPlayerAskFriendListRsp {
+  int32 retcode = 4; // LFAMDPIJNPJ
+  repeated FriendBrief ask_friend_list = 15 [packed = false]; // HKPNMAEDCDH
+}

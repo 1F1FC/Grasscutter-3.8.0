@@ -1,0 +1,10 @@
+// Native 3.8 FKFBKAKPCPA; CMDID 9783
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "HostPlayerNotifyOuterClass";
+
+message HostPlayerNotify {
+  uint32 host_peer_id = 7; // CBGCDKAELPE
+  uint32 host_uid = 13; // MDCLHPDHINL
+}

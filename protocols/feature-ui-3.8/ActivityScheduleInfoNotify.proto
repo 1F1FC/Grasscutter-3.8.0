@@ -1,0 +1,9 @@
+// Native 3.8 MJHHHMKDKIN; CMDID 26731
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ActivityScheduleInfoNotifyOuterClass";
+import "ActivityScheduleInfo.proto";
+message ActivityScheduleInfoNotify {
+  uint32 remain_fly_sea_lamp_num = 2; // IDOBNBFEDGA
+  repeated ActivityScheduleInfo activity_schedule_list = 8 [packed = false]; // HBEFHGLBNNO
+}

@@ -1,0 +1,8 @@
+// Native 3.8 NPDNBCCGGDG; CMDID 5721
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "AvatarFlycloakChangeNotifyOuterClass";
+message AvatarFlycloakChangeNotify {
+  uint32 flycloak_id = 1; // OIPCGIMPNFC
+  uint64 avatar_guid = 11; // PLCHFENJKDM
+}

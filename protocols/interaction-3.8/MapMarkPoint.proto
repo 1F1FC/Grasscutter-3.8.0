@@ -1,0 +1,16 @@
+// Native 3.8 PKNHDJJFADJ; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "MapMarkPointOuterClass";
+import "MapMarkFromType.proto";
+import "MapMarkPointType.proto";
+import "Vector.proto";
+message MapMarkPoint {
+  uint32 scene_id = 1; // BEODPIGBOJB
+  string name = 2; // PELJGIPOJGM
+  Vector pos = 3; // JHLFPPJEPAG
+  MapMarkPointType point_type = 4; // AOMJDKEMOKJ
+  uint32 monster_id = 5; // MHFIOMDJCGK
+  MapMarkFromType from_type = 6; // EHDPCPOKGAL
+  uint32 quest_id = 7; // HBNMJPKBOLN
+}

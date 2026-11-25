@@ -1,0 +1,9 @@
+// Native 3.8 FNAKBGCGLFJ; CMDID 6054
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "AvatarAddNotifyOuterClass";
+import "AvatarInfo.proto";
+message AvatarAddNotify {
+  AvatarInfo avatar = 5; // NDDLJGEECNM
+  bool is_in_team = 8; // GIOBCFPNKFG
+}

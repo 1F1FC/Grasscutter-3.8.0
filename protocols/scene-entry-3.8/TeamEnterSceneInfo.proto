@@ -1,0 +1,13 @@
+// Native 3.8 FDKPHACGCNL; CMDID 0
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "TeamEnterSceneInfoOuterClass";
+import "AbilityControlBlock.proto";
+import "AbilitySyncStateInfo.proto";
+
+message TeamEnterSceneInfo {
+  AbilityControlBlock ability_control_block = 2; // ECBJHMEPHCC
+  AbilitySyncStateInfo team_ability_info = 7; // KFJBPCBGPHP
+  uint32 team_entity_id = 12; // CLILMLDMHDE
+}

@@ -1,0 +1,7 @@
+// Native 3.8 IHJCHKJDEAE; CMDID 1837
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetPlayerSignatureReqOuterClass";
+message SetPlayerSignatureReq {
+  string signature = 2; // MLJJFOAMEGL
+}

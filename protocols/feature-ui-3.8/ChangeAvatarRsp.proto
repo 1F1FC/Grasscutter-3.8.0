@@ -1,0 +1,9 @@
+// Native 3.8 DICCJOLKAHH; CMDID 20488
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ChangeAvatarRspOuterClass";
+message ChangeAvatarRsp {
+  uint64 cur_guid = 4; // AABJMEFAHAJ
+  uint32 skill_id = 9; // FIMEIHMPGFJ
+  int32 retcode = 12; // LFAMDPIJNPJ
+}

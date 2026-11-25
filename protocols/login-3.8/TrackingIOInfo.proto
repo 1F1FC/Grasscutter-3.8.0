@@ -1,0 +1,17 @@
+// Integrated 3.8 schema. Native field numbers/types are preserved.
+// No proto package: existing Grasscutter descriptors reference unqualified message names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "TrackingIOInfoOuterClass";
+
+// Native type AMIKHACODNA; native CMDID 0
+// Semantic name candidate: TrackingIOInfo
+message TrackingIOInfo {
+  string GJDMBKPJDIO = 4;
+  string PNJJLJEBMPK = 5;
+  string KFJCFHFBNIM = 7;
+  string PKFJHELCHMJ = 8;
+  string EIJNDPAIAFG = 9;
+  string NAOAOFBMABF = 10;
+  string BKNMKIAPBBH = 15;
+}

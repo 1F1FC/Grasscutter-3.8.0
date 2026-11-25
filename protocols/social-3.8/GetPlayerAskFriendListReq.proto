@@ -1,0 +1,8 @@
+// Native 3.8 DOCPDHOLOCG; CMDID 8173
+// Optional fields without reviewed semantics retain native names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetPlayerAskFriendListReqOuterClass";
+
+message GetPlayerAskFriendListReq {
+}

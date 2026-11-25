@@ -1,0 +1,6 @@
+// Native 3.8 HLINGNDCGMP; CMDID 4986 (confirmed by live mall-button click)
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetShopmallDataReqOuterClass";
+message GetShopmallDataReq {
+}

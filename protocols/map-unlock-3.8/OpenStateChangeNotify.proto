@@ -1,0 +1,9 @@
+// Native 3.8 JKAILEDHMIC; CMDID 27035
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "OpenStateChangeNotifyOuterClass";
+
+message OpenStateChangeNotify {
+  map<uint32,uint32> open_state_map = 14; // BCLHEFCCKHP
+}

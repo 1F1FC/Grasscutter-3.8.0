@@ -1,0 +1,9 @@
+// Native 3.8 JKJEIEGMAOF; CMDID 7311
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "UpdatePlayerShowAvatarListRspOuterClass";
+message UpdatePlayerShowAvatarListRsp {
+  bool is_show_avatar = 4; // JAKABDADJNO
+  int32 retcode = 5; // LFAMDPIJNPJ
+  repeated uint32 show_avatar_id_list = 14 [packed = true]; // NBFMFNMNNMB
+}

@@ -1,0 +1,63 @@
+// Integrated 3.8 schema. Native field numbers/types are preserved.
+// No proto package: existing Grasscutter descriptors reference unqualified message names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PlayerLoginReqOuterClass";
+import "AdjustTrackingInfo.proto";
+import "TrackingIOInfo.proto";
+
+// Native type BMMDAOKKFPE; native CMDID 4356
+// Semantic name candidate: PlayerLoginReq
+message PlayerLoginReq {
+  uint32 FBOKBLJMPMC = 1;
+  uint64 KLKMAPHPKKI = 2;
+  // Reviewed native field name; native backing field DEDPCBPNJAE
+  string token = 3;
+  string PDGOGODFIIJ = 4;
+  bool OLNFKDKJMKL = 5;
+  string CEGCOAHHMDE = 6;
+  // Reviewed native field name; native backing field FPNNHFHNOKE
+  uint32 account_type = 7;
+  string DAHADJOKGFL = 8;
+  bool PAPGCAFCGNJ = 9;
+  uint32 AKBAPFPPCLC = 10;
+  // Field-name candidate; native backing field JBMAHHKPGEG
+  uint32 target_uid = 11;
+  // Reviewed native field name; native backing field BACGJBDHFAA
+  string account_uid = 12;
+  string BKHPEFPACNK = 13;
+  string EBHJKGJNAKC = 14;
+  string BKHNHJGAIJH = 15;
+  string CDBBKDEKPKL = 201;
+  bool HGKJODGMKAG = 252;
+  // Field-name candidate; native backing field CPADKGJMEDD
+  uint32 channel_id = 261;
+  uint32 OCHCGCADBAK = 502;
+  uint32 GPKEEPNNKKN = 672;
+  uint32 JPFHJIJPAFO = 748;
+  uint32 BJCFLNGKCAI = 778;
+  string MKHLFHHJCFJ = 804;
+  uint32 NPLGHGGAHHG = 813;
+  string NHMBCMIPBEE = 826;
+  TrackingIOInfo ENIDDBNFMHB = 838;
+  string OOABHODKHNP = 840;
+  string IGGOENICLCO = 876;
+  bytes PCPIGPCIBLF = 1008;
+  // Field-name candidate; native backing field CIFLGEIDOKB
+  uint32 tag = 1186;
+  bytes MFCHGGPPLBC = 1306;
+  uint32 HCMAKBIOCDL = 1410;
+  string CGPAOIPNDPH = 1414;
+  uint32 PMILAMHNKFF = 1440;
+  string OEAIFNGNKIE = 1459;
+  string BFOPCOKKCLA = 1485;
+  // Field-name candidate; native backing field DAEEFCKEEDP
+  string online_id = 1566;
+  uint32 CKCLNNCHIPA = 1657;
+  string EJDOFIALENF = 1679;
+  AdjustTrackingInfo BIODLJOAGFO = 1747;
+  uint32 OOGPGHAICMI = 1750;
+  string KOAACCNNDJJ = 1821;
+  uint32 BLBONKEAINL = 1932;
+  bytes MEJDPCNFOFD = 1940;
+}

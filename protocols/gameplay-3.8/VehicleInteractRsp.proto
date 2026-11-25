@@ -1,0 +1,17 @@
+// Native 3.8 COEFDMHDGNH; CMDID 23058
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "VehicleInteractRspOuterClass";
+import "Vector.proto";
+import "VehicleInteractType.proto";
+import "VehicleMember.proto";
+message VehicleInteractRsp {
+  int32 retcode = 1; // LFAMDPIJNPJ
+  uint32 gadget_id = 2; // ALJHFKCPMEM
+  uint32 IDLLLBLACAE = 5; // GKDGOCDOFFH
+  VehicleMember member = 7; // APDNNFOCPAL
+  uint32 entity_id = 8; // OOCHGFDKOBG
+  Vector GJBAMCLCLNK = 11; // GJBAMCLCLNK
+  VehicleInteractType interact_type = 13; // MDOPCFLOGGP
+  Vector IDHJLLCPCFG = 14; // IDHJLLCPCFG
+}

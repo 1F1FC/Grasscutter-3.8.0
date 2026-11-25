@@ -1,0 +1,33 @@
+// Native 3.8 PBNOCMBIPDJ; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GachaInfoOuterClass";
+import "GachaUpInfo.proto";
+message GachaInfo {
+  uint32 left_gacha_times = 1; // GJKJFHCGIAB
+  uint32 gacha_type = 2; // LPOICMLONNH
+  uint32 ten_cost_item_id = 3; // FLEHFBHICMF
+  string gacha_record_url = 4; // GAFJGMNCNOO
+  string gacha_preview_prefab_path = 5; // PHMNBFFFKMI
+  uint32 gacha_sort_id = 6; // BFIDCKAOMGC
+  uint32 schedule_id = 7; // DCNNOADMNLH
+  uint32 ten_cost_item_num = 8; // GGKKLKPCJDF
+  uint32 gacha_times_limit = 9; // DMEIDFIPNMM
+  uint32 cost_item_id = 10; // BACOMCGMNJG
+  string gacha_prefab_path = 11; // PGJFFHHEACF
+  uint32 end_time = 12; // NDHPLOOOEBE
+  uint32 begin_time = 13; // CBPHDOJOPPC
+  string gacha_prob_url = 14; // MHKMPMILOLN
+  uint32 cost_item_num = 15; // CNACCMFHNLE
+  repeated uint32 display_up4_item_list = 267 [packed = true]; // JPNILDLMBFF
+  uint32 cur_schedule_daily_gacha_times = 467; // APKPCDEIMGB
+  string gacha_prob_url_oversea = 563; // NIBBAIJMPEO
+  uint32 wish_progress = 694; // LELCKOPPMDG
+  string title_textmap = 1093; // KHBEOKNDGEG
+  uint32 wish_item_id = 1234; // LIDBHCOBMDM
+  bool is_new_wish = 1410; // FOPMCEBIOIA
+  repeated uint32 display_up5_item_list = 1581 [packed = true]; // ELEEGIPINPB
+  string gacha_record_url_oversea = 1664; // NKBIOLBOCHI
+  repeated GachaUpInfo gacha_up_info_list = 1744 [packed = false]; // CJBIDIEHKLO
+  uint32 wish_max_progress = 2032; // KGEOAPBCDAL
+}

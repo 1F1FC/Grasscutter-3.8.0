@@ -1,0 +1,8 @@
+// Native 3.8 FDGNPIKABKI; CMDID 3169
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "AvatarWearFlycloakReqOuterClass";
+message AvatarWearFlycloakReq {
+  uint32 flycloak_id = 5; // OIPCGIMPNFC
+  uint64 avatar_guid = 14; // PLCHFENJKDM
+}

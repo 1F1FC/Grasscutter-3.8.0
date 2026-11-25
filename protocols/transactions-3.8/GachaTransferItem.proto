@@ -1,0 +1,9 @@
+// Native 3.8 BHOOIGLMNNP; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GachaTransferItemOuterClass";
+import "ItemParam.proto";
+message GachaTransferItem {
+  ItemParam item = 2; // ODDPGOPCJAK
+  bool is_transfer_item_new = 6; // BAIJEIGFCHF
+}

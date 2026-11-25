@@ -1,0 +1,7 @@
+// Native 3.8 GFFOPGLLMAJ; CMDID 722
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetPlayerNameReqOuterClass";
+message SetPlayerNameReq {
+  string nick_name = 15; // MEAKDFJNGPF
+}

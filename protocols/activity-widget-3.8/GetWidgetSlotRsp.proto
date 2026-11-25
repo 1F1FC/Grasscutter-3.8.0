@@ -1,0 +1,9 @@
+// Native 3.8 GEKDGAHCOEG; CMDID 6382
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetWidgetSlotRspOuterClass";
+import "WidgetSlotData.proto";
+message GetWidgetSlotRsp {
+  int32 retcode = 8; // LFAMDPIJNPJ
+  repeated WidgetSlotData slot_list = 13 [packed = false]; // NOGOCDOEMAA
+}

@@ -1,0 +1,8 @@
+// Native 3.8 JAGOODPLNAK; CMDID 21854
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetPlayerNameRspOuterClass";
+message SetPlayerNameRsp {
+  string nick_name = 13; // MEAKDFJNGPF
+  int32 retcode = 15; // LFAMDPIJNPJ
+}

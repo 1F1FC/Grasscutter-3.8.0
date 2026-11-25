@@ -1,0 +1,8 @@
+// Native 3.8 NDLLCMHMKLP; CMDID 27994
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PlayerPropNotifyOuterClass";
+import "PropValue.proto";
+message PlayerPropNotify {
+  map<uint32,PropValue> prop_map = 14; // HEACPNLGJEK
+}

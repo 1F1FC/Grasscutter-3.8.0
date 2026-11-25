@@ -1,0 +1,18 @@
+// Integrated 3.8 schema. Native field numbers/types are preserved.
+// No proto package: existing Grasscutter descriptors reference unqualified message names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ResVersionConfigOuterClass";
+
+// Native type LKAEAIHJONL; native CMDID 0
+// Semantic name candidate: ResVersionConfig
+message ResVersionConfig {
+  // Field-name candidate; native backing field CBLBMLNDHCI
+  uint32 version = 1;
+  bool LIHLNJGGAAF = 2;
+  string KNADMCFKDLA = 3;
+  string HIDDENANPKJ = 4;
+  string OEAJFJNCBPO = 5;
+  string KMKPMDJFCEA = 6;
+  string IAMMBGFGBJI = 7;
+}

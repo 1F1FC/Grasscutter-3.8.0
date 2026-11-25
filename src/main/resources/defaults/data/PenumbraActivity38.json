@@ -1,0 +1,2607 @@
+{
+  "source": {
+    "repository": "DimbreathBot/AnimeGameData",
+    "revision": "6b5b54aa48e0158350cd82d0732d1667140dd860",
+    "version": "OSRELWin3.8.0_R15939604_S15665320_D15939604",
+    "files": {
+      "PenumbraOverAllExcelConfigData.json": {
+        "sha256": "116a63ab885441ef117b60ab4ea2bed757cb11a76fec0494f80cfc6e4c75db07",
+        "rows": 1
+      },
+      "TargetShootingLevelExcelConfigData.json": {
+        "sha256": "8a45a24aaf52086c555007bf82d45f35df535342e6ae0f503771dd6869d60281",
+        "rows": 4
+      },
+      "FlightGearLevelExcelConfigData.json": {
+        "sha256": "0e58fa182f6eea561bd0de086970f6ff535d914943a557622fdd2d5ca6b101be",
+        "rows": 4
+      },
+      "BladeDanceLevelExcelConfigData.json": {
+        "sha256": "ad816f8ea191549c1b098299bcaba2839ae4f44082aa20f602c79a8d519a67ae",
+        "rows": 4
+      },
+      "ShuffleBoardLevelExcelConfigData.json": {
+        "sha256": "97190b195231878660489ff9283aa84ba0586cebccea0da7ef030c097d57ab86",
+        "rows": 8
+      },
+      "ActivityCharAmusementOverallExcelConfigData.json": {
+        "sha256": "957ff2e949c8ab00141b9a76b4daa51d28cd6873e8878ef006d97926a1f40f87",
+        "rows": 2
+      },
+      "ActivityCharAmusementStageExcelConfigData.json": {
+        "sha256": "50b7766211bef1ae34bf5291a4acf8ebe3766b35d4602dff84c31fb1c014060f",
+        "rows": 10
+      },
+      "ActivityCharAmusementLevelExcelConfigData.json": {
+        "sha256": "b46db44956408dc01733605f465c44f2deb7ab208149107177e978b7232075ae",
+        "rows": 40
+      },
+      "NewActivityCondExcelConfigData.json": {
+        "sha256": "f3d8d2e70bced08f78d95319b0b974eb1ad8534d63f889923a49225eb1b170bd",
+        "rows": 1434
+      }
+    }
+  },
+  "tables": {
+    "PenumbraOverAllExcelConfigData.json": [
+      {
+        "id": 2023,
+        "LJCGJABHFLJ": 220082,
+        "PAEKKDMPBAK": 220083,
+        "JLEFFLAALNF": 1008,
+        "NCHHOHMMGLO": "",
+        "POBBIDFBDFA": 100.0,
+        "DFOAKENGJFC": 160.0,
+        "MIGKGJOOLJO": 50,
+        "PPKEPDMGBGI": [
+          1,
+          4,
+          6,
+          8
+        ],
+        "HEBAEMHBKGN": 73527,
+        "AJDILBPIGJP": 201501,
+        "FBOOINFBHKA": 101,
+        "GOPIHOOEAGK": 73528,
+        "PFMACLBFKMM": 73526,
+        "BGBFJFLHIKE": 73529,
+        "DBHBLFMGOKD": 2.5,
+        "LFMAIHKLMCN": [
+          12023001,
+          12023002,
+          12023003,
+          12023004,
+          12023005
+        ]
+      }
+    ],
+    "TargetShootingLevelExcelConfigData.json": [
+      {
+        "levelId": 1,
+        "MABBEEKJGKK": 2,
+        "NCELMEBLIGC": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          9
+        ],
+        "galleryId": 52001,
+        "groupId": 510010001,
+        "KFMKJHOKEOK": 60,
+        "BCDMBJPCLFJ": 90,
+        "JHCFJPOMPFO": 1006,
+        "IJMMMHBKOEM": 1003,
+        "MAFDHIKICCP": [
+          1004,
+          1005
+        ],
+        "LJBCCDNGNBJ": [
+          1001,
+          1002
+        ],
+        "DFBBOKPNMBG": 120,
+        "EAADLHFPHPB": 20,
+        "draftId": 10011,
+        "titleTextMapHash": 927082945,
+        "descTextMapHash": 2151460819,
+        "watcherList": [
+          12023101,
+          12023102,
+          12023103
+        ],
+        "FMBIDCEGIBL": 13104,
+        "scoreLevelList": [
+          2000,
+          4000,
+          6000
+        ],
+        "PBMCGOKNKAE": 13124,
+        "EHKFCOBKMCA": 9.0,
+        "NPGIAGGHIGL": 5,
+        "MMGGPBNKCKE": 1231
+      },
+      {
+        "levelId": 2,
+        "AAEEHDIEMJA": 1,
+        "MABBEEKJGKK": 3,
+        "NCELMEBLIGC": [
+          7,
+          1,
+          2,
+          3,
+          4,
+          6,
+          9
+        ],
+        "galleryId": 52002,
+        "groupId": 510010022,
+        "KFMKJHOKEOK": 60,
+        "BCDMBJPCLFJ": 90,
+        "JHCFJPOMPFO": 22016,
+        "IJMMMHBKOEM": 22013,
+        "MAFDHIKICCP": [
+          22014,
+          22015
+        ],
+        "LJBCCDNGNBJ": [
+          22011,
+          22012
+        ],
+        "DFBBOKPNMBG": 120,
+        "EAADLHFPHPB": 20,
+        "draftId": 10012,
+        "titleTextMapHash": 3776737761,
+        "descTextMapHash": 4036426499,
+        "watcherList": [
+          12023111,
+          12023112,
+          12023113
+        ],
+        "FMBIDCEGIBL": 13107,
+        "scoreLevelList": [
+          2000,
+          4000,
+          6000
+        ],
+        "PBMCGOKNKAE": 13105,
+        "EHKFCOBKMCA": 14.0,
+        "NPGIAGGHIGL": 5,
+        "MMGGPBNKCKE": 22434
+      },
+      {
+        "levelId": 3,
+        "AAEEHDIEMJA": 2,
+        "MABBEEKJGKK": 4,
+        "NCELMEBLIGC": [
+          8,
+          7,
+          10,
+          11,
+          3,
+          12,
+          13,
+          14
+        ],
+        "galleryId": 52003,
+        "groupId": 510010002,
+        "KFMKJHOKEOK": 60,
+        "BCDMBJPCLFJ": 90,
+        "JHCFJPOMPFO": 2016,
+        "IJMMMHBKOEM": 2013,
+        "MAFDHIKICCP": [
+          2014,
+          2015
+        ],
+        "LJBCCDNGNBJ": [
+          2011,
+          2012
+        ],
+        "DFBBOKPNMBG": 120,
+        "EAADLHFPHPB": 20,
+        "draftId": 10013,
+        "titleTextMapHash": 1370545689,
+        "descTextMapHash": 1196411083,
+        "watcherList": [
+          12023121,
+          12023122,
+          12023123
+        ],
+        "FMBIDCEGIBL": 13108,
+        "scoreLevelList": [
+          2000,
+          4000,
+          6000
+        ],
+        "PBMCGOKNKAE": 13106,
+        "EHKFCOBKMCA": 2.0,
+        "NPGIAGGHIGL": 5,
+        "MMGGPBNKCKE": 2276
+      },
+      {
+        "levelId": 4,
+        "AAEEHDIEMJA": 3,
+        "MABBEEKJGKK": 4,
+        "NCELMEBLIGC": [
+          8,
+          7,
+          10,
+          11,
+          3,
+          12,
+          13
+        ],
+        "galleryId": 52004,
+        "groupId": 510010023,
+        "KFMKJHOKEOK": 60,
+        "BCDMBJPCLFJ": 90,
+        "JHCFJPOMPFO": 23089,
+        "IJMMMHBKOEM": 23086,
+        "MAFDHIKICCP": [
+          23087,
+          23088
+        ],
+        "LJBCCDNGNBJ": [
+          23084,
+          23085
+        ],
+        "DFBBOKPNMBG": 120,
+        "EAADLHFPHPB": 20,
+        "draftId": 10014,
+        "titleTextMapHash": 4189246185,
+        "descTextMapHash": 3817506251,
+        "watcherList": [
+          12023131,
+          12023132,
+          12023133
+        ],
+        "FMBIDCEGIBL": 13108,
+        "scoreLevelList": [
+          2000,
+          4000,
+          6000
+        ],
+        "EHKFCOBKMCA": 2.0,
+        "NPGIAGGHIGL": 5,
+        "MMGGPBNKCKE": 23496
+      }
+    ],
+    "FlightGearLevelExcelConfigData.json": [
+      {
+        "levelId": 1,
+        "MABBEEKJGKK": 2,
+        "galleryId": 52101,
+        "groupId": 510010193,
+        "HJIIHCKKIHN": 20230101,
+        "NBCGNFHDHJF": 13109,
+        "DGHGBMNNIOG": "UI_ACTIVITY_PENADV_FLIGHTGEAR_LOADING_TIPS",
+        "DBHBLFMGOKD": 2.5,
+        "watcherList": [
+          12023201,
+          12023202,
+          12023203
+        ],
+        "LLMPKGJCDMB": 193099,
+        "CLGMPONIEIC": 193098,
+        "FDODOOGOBON": 20,
+        "AAFGFGGKJAM": 30,
+        "scoreLevelList": [
+          1000,
+          2000,
+          3000
+        ]
+      },
+      {
+        "levelId": 2,
+        "MABBEEKJGKK": 3,
+        "galleryId": 52102,
+        "groupId": 510010137,
+        "HJIIHCKKIHN": 20230102,
+        "NBCGNFHDHJF": 13109,
+        "DGHGBMNNIOG": "UI_ACTIVITY_PENADV_FLIGHTGEAR_LOADING_TIPS",
+        "DBHBLFMGOKD": 2.5,
+        "watcherList": [
+          12023211,
+          12023212,
+          12023213
+        ],
+        "LLMPKGJCDMB": 137083,
+        "CLGMPONIEIC": 137082,
+        "FDODOOGOBON": 20,
+        "AAFGFGGKJAM": 30,
+        "scoreLevelList": [
+          1000,
+          2000,
+          3000
+        ]
+      },
+      {
+        "levelId": 3,
+        "MABBEEKJGKK": 4,
+        "galleryId": 52103,
+        "groupId": 510010136,
+        "HJIIHCKKIHN": 20230103,
+        "NBCGNFHDHJF": 13109,
+        "DGHGBMNNIOG": "UI_ACTIVITY_PENADV_FLIGHTGEAR_LOADING_TIPS",
+        "DBHBLFMGOKD": 2.5,
+        "watcherList": [
+          12023221,
+          12023222,
+          12023223
+        ],
+        "LLMPKGJCDMB": 136083,
+        "CLGMPONIEIC": 136082,
+        "FDODOOGOBON": 20,
+        "AAFGFGGKJAM": 30,
+        "scoreLevelList": [
+          1000,
+          2000,
+          3000
+        ]
+      },
+      {
+        "levelId": 4,
+        "MABBEEKJGKK": 4,
+        "galleryId": 52104,
+        "groupId": 510010135,
+        "HJIIHCKKIHN": 20230104,
+        "NBCGNFHDHJF": 13109,
+        "DGHGBMNNIOG": "UI_ACTIVITY_PENADV_FLIGHTGEAR_LOADING_TIPS",
+        "DBHBLFMGOKD": 2.5,
+        "watcherList": [
+          12023231,
+          12023232,
+          12023233
+        ],
+        "JNNJNHMBHPP": 10119,
+        "LLMPKGJCDMB": 135081,
+        "CLGMPONIEIC": 135080,
+        "FDODOOGOBON": 20,
+        "AAFGFGGKJAM": 30,
+        "scoreLevelList": [
+          1000,
+          2000,
+          3000
+        ]
+      }
+    ],
+    "BladeDanceLevelExcelConfigData.json": [
+      {
+        "id": 1,
+        "MABBEEKJGKK": 2,
+        "BIFMAFFKEAB": 15,
+        "BNHCCPGLKCO": 150,
+        "dungeonId": 9301,
+        "NBCGNFHDHJF": 13100,
+        "galleryId": 52301,
+        "groupId": 235914001,
+        "watcherList": [
+          12023301,
+          12023302,
+          12023303
+        ],
+        "buffList": [
+          1,
+          2
+        ],
+        "GHLNKJDOILJ": 3271079855,
+        "CIKLFGMBFCD": 1058662196
+      },
+      {
+        "id": 2,
+        "MABBEEKJGKK": 3,
+        "BIFMAFFKEAB": 15,
+        "BNHCCPGLKCO": 150,
+        "dungeonId": 9302,
+        "NBCGNFHDHJF": 13100,
+        "galleryId": 52302,
+        "groupId": 235915002,
+        "watcherList": [
+          12023311,
+          12023312,
+          12023313
+        ],
+        "buffList": [
+          1,
+          3
+        ],
+        "GHLNKJDOILJ": 2403740991,
+        "CIKLFGMBFCD": 2194455452
+      },
+      {
+        "id": 3,
+        "MABBEEKJGKK": 4,
+        "BIFMAFFKEAB": 15,
+        "BNHCCPGLKCO": 150,
+        "dungeonId": 9303,
+        "NBCGNFHDHJF": 13100,
+        "galleryId": 52303,
+        "groupId": 235916002,
+        "watcherList": [
+          12023321,
+          12023322,
+          12023323
+        ],
+        "buffList": [
+          1,
+          4
+        ],
+        "GHLNKJDOILJ": 739350375,
+        "CIKLFGMBFCD": 431550132
+      },
+      {
+        "id": 4,
+        "MABBEEKJGKK": 4,
+        "BIFMAFFKEAB": 15,
+        "BNHCCPGLKCO": 150,
+        "dungeonId": 9304,
+        "NBCGNFHDHJF": 13100,
+        "galleryId": 52304,
+        "groupId": 235917002,
+        "watcherList": [
+          12023331,
+          12023332,
+          12023333
+        ],
+        "buffList": [
+          1,
+          5
+        ],
+        "GHLNKJDOILJ": 3238184983,
+        "CIKLFGMBFCD": 4234830092
+      }
+    ],
+    "ShuffleBoardLevelExcelConfigData.json": [
+      {
+        "id": 1,
+        "MABBEEKJGKK": 2,
+        "NILOKPJDOEL": 1,
+        "BEEHKKNAFKD": 4,
+        "NCJLCOPDPIL": 6,
+        "NBBGMEIJLCK": 10,
+        "prefabPath": "ART/UI/UIScene/ShuffleBoardLevel/Penumbra_ShuffleBoard_Level_01",
+        "NBCGNFHDHJF": 13112,
+        "titleTextMapHash": 2858109786,
+        "descTextMapHash": 2957994537,
+        "previewItems": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "KPBELPGFPDM": "ART/UI/Atlas/Activity/PenAdv/UI_Pic_ShuffleBoardMap_01",
+        "watcherList": [
+          12023401,
+          12023402,
+          12023403
+        ]
+      },
+      {
+        "id": 2,
+        "MABBEEKJGKK": 2,
+        "KLKKEAMNHDJ": 1,
+        "NILOKPJDOEL": 1,
+        "BEEHKKNAFKD": 4,
+        "NCJLCOPDPIL": 6,
+        "NBBGMEIJLCK": 10,
+        "prefabPath": "ART/UI/UIScene/ShuffleBoardLevel/Penumbra_ShuffleBoard_Level_02",
+        "JOJFBKGJLKN": 1475,
+        "NBCGNFHDHJF": 13112,
+        "titleTextMapHash": 1051620882,
+        "descTextMapHash": 932360721,
+        "previewItems": [
+          1,
+          3,
+          1,
+          3
+        ],
+        "KPBELPGFPDM": "ART/UI/Atlas/Activity/PenAdv/UI_Pic_ShuffleBoardMap_02",
+        "watcherList": [
+          12023411,
+          12023412,
+          12023413
+        ]
+      },
+      {
+        "id": 3,
+        "MABBEEKJGKK": 3,
+        "KLKKEAMNHDJ": 2,
+        "NILOKPJDOEL": 1,
+        "BEEHKKNAFKD": 4,
+        "NCJLCOPDPIL": 6,
+        "NBBGMEIJLCK": 10,
+        "prefabPath": "ART/UI/UIScene/ShuffleBoardLevel/Penumbra_ShuffleBoard_Level_03",
+        "JOJFBKGJLKN": 1474,
+        "NBCGNFHDHJF": 13112,
+        "titleTextMapHash": 3540545386,
+        "descTextMapHash": 590010489,
+        "previewItems": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "KPBELPGFPDM": "ART/UI/Atlas/Activity/PenAdv/UI_Pic_ShuffleBoardMap_03",
+        "watcherList": [
+          12023421,
+          12023422,
+          12023423
+        ]
+      },
+      {
+        "id": 4,
+        "MABBEEKJGKK": 3,
+        "KLKKEAMNHDJ": 3,
+        "NILOKPJDOEL": 1,
+        "BEEHKKNAFKD": 4,
+        "NCJLCOPDPIL": 6,
+        "NBBGMEIJLCK": 10,
+        "prefabPath": "ART/UI/UIScene/ShuffleBoardLevel/Penumbra_ShuffleBoard_Level_04",
+        "NBCGNFHDHJF": 13112,
+        "titleTextMapHash": 3843062538,
+        "descTextMapHash": 1275259745,
+        "previewItems": [
+          1,
+          3,
+          1,
+          2
+        ],
+        "KPBELPGFPDM": "ART/UI/Atlas/Activity/PenAdv/UI_Pic_ShuffleBoardMap_04",
+        "watcherList": [
+          12023431,
+          12023432,
+          12023433
+        ]
+      },
+      {
+        "id": 5,
+        "MABBEEKJGKK": 4,
+        "KLKKEAMNHDJ": 4,
+        "NILOKPJDOEL": 1,
+        "BEEHKKNAFKD": 5,
+        "NCJLCOPDPIL": 8,
+        "NBBGMEIJLCK": 12,
+        "prefabPath": "ART/UI/UIScene/ShuffleBoardLevel/Penumbra_ShuffleBoard_Level_05",
+        "NBCGNFHDHJF": 13112,
+        "titleTextMapHash": 3622637778,
+        "descTextMapHash": 1778582945,
+        "previewItems": [
+          1,
+          1,
+          2,
+          3,
+          1
+        ],
+        "KPBELPGFPDM": "ART/UI/Atlas/Activity/PenAdv/UI_Pic_ShuffleBoardMap_05",
+        "watcherList": [
+          12023441,
+          12023442,
+          12023443
+        ]
+      },
+      {
+        "id": 6,
+        "MABBEEKJGKK": 4,
+        "KLKKEAMNHDJ": 5,
+        "NILOKPJDOEL": 1,
+        "BEEHKKNAFKD": 5,
+        "NCJLCOPDPIL": 8,
+        "NBBGMEIJLCK": 12,
+        "prefabPath": "ART/UI/UIScene/ShuffleBoardLevel/Penumbra_ShuffleBoard_Level_06",
+        "NBCGNFHDHJF": 13112,
+        "titleTextMapHash": 106854914,
+        "descTextMapHash": 3333181273,
+        "previewItems": [
+          1,
+          3,
+          1,
+          3,
+          1
+        ],
+        "KPBELPGFPDM": "ART/UI/Atlas/Activity/PenAdv/UI_Pic_ShuffleBoardMap_06",
+        "watcherList": [
+          12023451,
+          12023452,
+          12023453
+        ]
+      },
+      {
+        "id": 7,
+        "MABBEEKJGKK": 4,
+        "KLKKEAMNHDJ": 6,
+        "NILOKPJDOEL": 1,
+        "BEEHKKNAFKD": 5,
+        "NCJLCOPDPIL": 8,
+        "NBBGMEIJLCK": 12,
+        "prefabPath": "ART/UI/UIScene/ShuffleBoardLevel/Penumbra_ShuffleBoard_Level_07",
+        "NBCGNFHDHJF": 13112,
+        "titleTextMapHash": 2082301130,
+        "descTextMapHash": 2637970433,
+        "previewItems": [
+          1,
+          1,
+          3,
+          3,
+          2
+        ],
+        "KPBELPGFPDM": "ART/UI/Atlas/Activity/PenAdv/UI_Pic_ShuffleBoardMap_07",
+        "watcherList": [
+          12023461,
+          12023462,
+          12023463
+        ]
+      },
+      {
+        "id": 8,
+        "MABBEEKJGKK": 4,
+        "KLKKEAMNHDJ": 7,
+        "NILOKPJDOEL": 1,
+        "BEEHKKNAFKD": 5,
+        "NCJLCOPDPIL": 8,
+        "NBBGMEIJLCK": 12,
+        "prefabPath": "ART/UI/UIScene/ShuffleBoardLevel/Penumbra_ShuffleBoard_Level_08",
+        "NBCGNFHDHJF": 13112,
+        "titleTextMapHash": 2008895442,
+        "descTextMapHash": 1531152193,
+        "previewItems": [
+          1,
+          1,
+          3,
+          2,
+          3
+        ],
+        "KPBELPGFPDM": "ART/UI/Atlas/Activity/PenAdv/UI_Pic_ShuffleBoardMap_08",
+        "watcherList": [
+          12023471,
+          12023472,
+          12023473
+        ]
+      }
+    ],
+    "ActivityCharAmusementOverallExcelConfigData.json": [
+      {
+        "scheduleId": 5099001,
+        "KECPPBLMNPH": 3,
+        "watcherIdList": [
+          1509901,
+          1509902,
+          1509903,
+          1509904,
+          1509905,
+          1509906,
+          1509907
+        ],
+        "MKFJCODJMFI": 8,
+        "COFGAHKAMCB": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "scheduleId": 5141001,
+        "KECPPBLMNPH": 3,
+        "watcherIdList": [
+          1514101,
+          1514102,
+          1514103,
+          1514104,
+          1514105
+        ],
+        "MKFJCODJMFI": 8,
+        "COFGAHKAMCB": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ],
+    "ActivityCharAmusementStageExcelConfigData.json": [
+      {
+        "stageId": 1,
+        "AHHFLDHGNPJ": "STAGE_TYPE_NORMAL",
+        "NHHMLPFDKGA": [
+          9,
+          11,
+          13
+        ],
+        "dayIndex": 1,
+        "stageNameTextMapHash": 2246554330
+      },
+      {
+        "stageId": 2,
+        "AHHFLDHGNPJ": "STAGE_TYPE_NORMAL",
+        "NHHMLPFDKGA": [
+          1,
+          5,
+          15
+        ],
+        "dayIndex": 2,
+        "stageNameTextMapHash": 1467929026
+      },
+      {
+        "stageId": 3,
+        "AHHFLDHGNPJ": "STAGE_TYPE_NORMAL",
+        "NHHMLPFDKGA": [
+          4,
+          12,
+          17
+        ],
+        "dayIndex": 3,
+        "stageNameTextMapHash": 4185100154
+      },
+      {
+        "stageId": 4,
+        "AHHFLDHGNPJ": "STAGE_TYPE_NORMAL",
+        "NHHMLPFDKGA": [
+          7,
+          10,
+          6
+        ],
+        "dayIndex": 4,
+        "stageNameTextMapHash": 1973797482
+      },
+      {
+        "stageId": 5,
+        "AHHFLDHGNPJ": "STAGE_TYPE_RANDOM",
+        "NHHMLPFDKGA": [],
+        "dayIndex": 5,
+        "stageNameTextMapHash": 2184004626
+      },
+      {
+        "stageId": 6,
+        "AHHFLDHGNPJ": "STAGE_TYPE_NORMAL",
+        "NHHMLPFDKGA": [
+          37,
+          40,
+          31
+        ],
+        "dayIndex": 1,
+        "stageNameTextMapHash": 891489362
+      },
+      {
+        "stageId": 7,
+        "AHHFLDHGNPJ": "STAGE_TYPE_NORMAL",
+        "NHHMLPFDKGA": [
+          35,
+          39,
+          30
+        ],
+        "dayIndex": 2,
+        "stageNameTextMapHash": 1923852442
+      },
+      {
+        "stageId": 8,
+        "AHHFLDHGNPJ": "STAGE_TYPE_NORMAL",
+        "NHHMLPFDKGA": [
+          38,
+          19,
+          25
+        ],
+        "dayIndex": 3,
+        "stageNameTextMapHash": 3647809002
+      },
+      {
+        "stageId": 9,
+        "AHHFLDHGNPJ": "STAGE_TYPE_NORMAL",
+        "NHHMLPFDKGA": [
+          36,
+          27,
+          23
+        ],
+        "dayIndex": 4,
+        "stageNameTextMapHash": 430863634
+      },
+      {
+        "stageId": 10,
+        "AHHFLDHGNPJ": "STAGE_TYPE_RANDOM",
+        "NHHMLPFDKGA": [],
+        "dayIndex": 5,
+        "stageNameTextMapHash": 697140114
+      }
+    ],
+    "ActivityCharAmusementLevelExcelConfigData.json": [
+      {
+        "levelId": 1,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 28001,
+        "GPDNECPCFEG": 240,
+        "DCECEDOFGCI": 440,
+        "ECHJPFNPIMK": [
+          6041
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_01",
+        "levelNameTextMapHash": 4118195393,
+        "levelDescTextMapHash": 3678785393,
+        "AIEPBMFAKKJ": 4012773663
+      },
+      {
+        "levelId": 2,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 28002,
+        "GPDNECPCFEG": 200,
+        "DCECEDOFGCI": 340,
+        "ECHJPFNPIMK": [
+          6007
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_02",
+        "levelNameTextMapHash": 2736653673,
+        "levelDescTextMapHash": 3504321161,
+        "AIEPBMFAKKJ": 1404323319
+      },
+      {
+        "levelId": 3,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 28003,
+        "GPDNECPCFEG": 200,
+        "DCECEDOFGCI": 350,
+        "ECHJPFNPIMK": [
+          6038
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_03",
+        "levelNameTextMapHash": 3651758369,
+        "levelDescTextMapHash": 1120481057,
+        "AIEPBMFAKKJ": 3788822311
+      },
+      {
+        "levelId": 4,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 28004,
+        "GPDNECPCFEG": 220,
+        "DCECEDOFGCI": 350,
+        "ECHJPFNPIMK": [
+          6000
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_04",
+        "levelNameTextMapHash": 1742641241,
+        "levelDescTextMapHash": 3296315905,
+        "AIEPBMFAKKJ": 1575980511
+      },
+      {
+        "levelId": 5,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 28005,
+        "GPDNECPCFEG": 180,
+        "DCECEDOFGCI": 500,
+        "ECHJPFNPIMK": [
+          6025
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_05",
+        "levelNameTextMapHash": 648534553,
+        "levelDescTextMapHash": 1873020785,
+        "AIEPBMFAKKJ": 526852631
+      },
+      {
+        "levelId": 6,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 28006,
+        "GPDNECPCFEG": 180,
+        "DCECEDOFGCI": 420,
+        "ECHJPFNPIMK": [
+          6006
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_06",
+        "levelNameTextMapHash": 3783052041,
+        "levelDescTextMapHash": 42901433,
+        "AIEPBMFAKKJ": 2430326735
+      },
+      {
+        "levelId": 7,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 28007,
+        "GPDNECPCFEG": 250,
+        "DCECEDOFGCI": 800,
+        "ECHJPFNPIMK": [
+          6015
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_07",
+        "levelNameTextMapHash": 530272073,
+        "levelDescTextMapHash": 3180331065,
+        "AIEPBMFAKKJ": 2732377727
+      },
+      {
+        "levelId": 8,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 28008,
+        "GPDNECPCFEG": 220,
+        "DCECEDOFGCI": 700,
+        "ECHJPFNPIMK": [
+          6031
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_08",
+        "levelNameTextMapHash": 2746285185,
+        "levelDescTextMapHash": 2370742017,
+        "AIEPBMFAKKJ": 889622119
+      },
+      {
+        "levelId": 9,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 28009,
+        "GPDNECPCFEG": 35,
+        "DCECEDOFGCI": 75,
+        "ECHJPFNPIMK": [
+          6003,
+          6044
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_09",
+        "levelNameTextMapHash": 370924033,
+        "levelDescTextMapHash": 494982705,
+        "AIEPBMFAKKJ": 2496044079
+      },
+      {
+        "levelId": 10,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 28010,
+        "GPDNECPCFEG": 35,
+        "DCECEDOFGCI": 60,
+        "ECHJPFNPIMK": [
+          6043
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_10",
+        "levelNameTextMapHash": 2569872153,
+        "levelDescTextMapHash": 723593721,
+        "AIEPBMFAKKJ": 2088029447
+      },
+      {
+        "levelId": 11,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 28011,
+        "GPDNECPCFEG": 220,
+        "DCECEDOFGCI": 320,
+        "ECHJPFNPIMK": [
+          6035
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_11",
+        "levelNameTextMapHash": 2224758057,
+        "levelDescTextMapHash": 4267659481,
+        "AIEPBMFAKKJ": 2379485567
+      },
+      {
+        "levelId": 12,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 28012,
+        "GPDNECPCFEG": 280,
+        "DCECEDOFGCI": 430,
+        "ECHJPFNPIMK": [
+          6055
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_12",
+        "levelNameTextMapHash": 3682886401,
+        "levelDescTextMapHash": 2564265001,
+        "AIEPBMFAKKJ": 2325118047
+      },
+      {
+        "levelId": 13,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_FIGHT",
+        "galleryId": 28013,
+        "GPDNECPCFEG": 16,
+        "DCECEDOFGCI": 28,
+        "ECHJPFNPIMK": [
+          6028
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_13",
+        "levelNameTextMapHash": 3196467321,
+        "levelDescTextMapHash": 574760073,
+        "AIEPBMFAKKJ": 1889672511
+      },
+      {
+        "levelId": 14,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_FIGHT",
+        "galleryId": 28014,
+        "GPDNECPCFEG": 12,
+        "DCECEDOFGCI": 18,
+        "ECHJPFNPIMK": [
+          6019
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_14",
+        "levelNameTextMapHash": 3753408609,
+        "levelDescTextMapHash": 3834788817,
+        "AIEPBMFAKKJ": 3801638351
+      },
+      {
+        "levelId": 15,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_FIGHT",
+        "galleryId": 28015,
+        "GPDNECPCFEG": 20,
+        "DCECEDOFGCI": 30,
+        "ECHJPFNPIMK": [
+          6056,
+          6029
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_15",
+        "levelNameTextMapHash": 504555649,
+        "levelDescTextMapHash": 644886985,
+        "AIEPBMFAKKJ": 2520803423
+      },
+      {
+        "levelId": 16,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_FIGHT",
+        "galleryId": 28016,
+        "GPDNECPCFEG": 20,
+        "DCECEDOFGCI": 25,
+        "ECHJPFNPIMK": [
+          6033,
+          6039
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_16",
+        "levelNameTextMapHash": 1889363217,
+        "levelDescTextMapHash": 3889717865,
+        "AIEPBMFAKKJ": 3410428063
+      },
+      {
+        "levelId": 17,
+        "weight": 7,
+        "FPECFFPFIBI": "LEVEL_TYPE_FIGHT",
+        "galleryId": 28017,
+        "GPDNECPCFEG": 8,
+        "DCECEDOFGCI": 12,
+        "ECHJPFNPIMK": [
+          6022
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_17",
+        "levelNameTextMapHash": 2548521961,
+        "levelDescTextMapHash": 3418390409,
+        "AIEPBMFAKKJ": 4011301823
+      },
+      {
+        "levelId": 18,
+        "weight": 7,
+        "FPECFFPFIBI": "LEVEL_TYPE_FIGHT",
+        "galleryId": 28018,
+        "GPDNECPCFEG": 8,
+        "DCECEDOFGCI": 10,
+        "ECHJPFNPIMK": [
+          6037
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_18",
+        "levelNameTextMapHash": 1220578905,
+        "levelDescTextMapHash": 3921068913,
+        "AIEPBMFAKKJ": 1664306135
+      },
+      {
+        "levelId": 19,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50001,
+        "GPDNECPCFEG": 210,
+        "DCECEDOFGCI": 440,
+        "ECHJPFNPIMK": [
+          6041
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_01",
+        "levelNameTextMapHash": 211784361,
+        "levelDescTextMapHash": 3221225329,
+        "AIEPBMFAKKJ": 1472960023
+      },
+      {
+        "levelId": 20,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50002,
+        "GPDNECPCFEG": 160,
+        "DCECEDOFGCI": 340,
+        "ECHJPFNPIMK": [
+          6007
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_02",
+        "levelNameTextMapHash": 4180471713,
+        "levelDescTextMapHash": 4092345121,
+        "AIEPBMFAKKJ": 1182513639
+      },
+      {
+        "levelId": 21,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50003,
+        "GPDNECPCFEG": 170,
+        "DCECEDOFGCI": 320,
+        "ECHJPFNPIMK": [
+          6038
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_03",
+        "levelNameTextMapHash": 3321048817,
+        "levelDescTextMapHash": 1999712081,
+        "AIEPBMFAKKJ": 1401748391
+      },
+      {
+        "levelId": 22,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50004,
+        "GPDNECPCFEG": 190,
+        "DCECEDOFGCI": 320,
+        "ECHJPFNPIMK": [
+          6000
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_04",
+        "levelNameTextMapHash": 2164668537,
+        "levelDescTextMapHash": 1732515489,
+        "AIEPBMFAKKJ": 1826977303
+      },
+      {
+        "levelId": 23,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50005,
+        "GPDNECPCFEG": 180,
+        "DCECEDOFGCI": 450,
+        "ECHJPFNPIMK": [
+          6025
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_05",
+        "levelNameTextMapHash": 2599672289,
+        "levelDescTextMapHash": 4091852761,
+        "AIEPBMFAKKJ": 1343734631
+      },
+      {
+        "levelId": 24,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50006,
+        "GPDNECPCFEG": 180,
+        "DCECEDOFGCI": 420,
+        "ECHJPFNPIMK": [
+          6006
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_06",
+        "levelNameTextMapHash": 1690610401,
+        "levelDescTextMapHash": 3300225057,
+        "AIEPBMFAKKJ": 3202173879
+      },
+      {
+        "levelId": 25,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50007,
+        "GPDNECPCFEG": 180,
+        "DCECEDOFGCI": 680,
+        "ECHJPFNPIMK": [
+          6015
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_07",
+        "levelNameTextMapHash": 3893457433,
+        "levelDescTextMapHash": 906202497,
+        "AIEPBMFAKKJ": 3766298991
+      },
+      {
+        "levelId": 26,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50008,
+        "GPDNECPCFEG": 140,
+        "DCECEDOFGCI": 550,
+        "ECHJPFNPIMK": [
+          6031
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_08",
+        "levelNameTextMapHash": 271391257,
+        "levelDescTextMapHash": 1479053697,
+        "AIEPBMFAKKJ": 2767039679
+      },
+      {
+        "levelId": 27,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50009,
+        "GPDNECPCFEG": 35,
+        "DCECEDOFGCI": 75,
+        "ECHJPFNPIMK": [
+          6003,
+          6044
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_09",
+        "levelNameTextMapHash": 2393353337,
+        "levelDescTextMapHash": 304579273,
+        "AIEPBMFAKKJ": 4181651015
+      },
+      {
+        "levelId": 28,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50010,
+        "GPDNECPCFEG": 35,
+        "DCECEDOFGCI": 60,
+        "ECHJPFNPIMK": [
+          6043
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_10",
+        "levelNameTextMapHash": 3008713489,
+        "levelDescTextMapHash": 1844229465,
+        "AIEPBMFAKKJ": 3373092591
+      },
+      {
+        "levelId": 29,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50011,
+        "GPDNECPCFEG": 220,
+        "DCECEDOFGCI": 320,
+        "ECHJPFNPIMK": [
+          6035
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_11",
+        "levelNameTextMapHash": 4283738457,
+        "levelDescTextMapHash": 127182449,
+        "AIEPBMFAKKJ": 4103014767
+      },
+      {
+        "levelId": 30,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50012,
+        "GPDNECPCFEG": 280,
+        "DCECEDOFGCI": 430,
+        "ECHJPFNPIMK": [
+          6055
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_12",
+        "levelNameTextMapHash": 1470431177,
+        "levelDescTextMapHash": 606486785,
+        "AIEPBMFAKKJ": 1251221535
+      },
+      {
+        "levelId": 31,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_FIGHT",
+        "galleryId": 50013,
+        "GPDNECPCFEG": 16,
+        "DCECEDOFGCI": 28,
+        "ECHJPFNPIMK": [
+          6028
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_13",
+        "levelNameTextMapHash": 1751979417,
+        "levelDescTextMapHash": 1918566457,
+        "AIEPBMFAKKJ": 37058559
+      },
+      {
+        "levelId": 32,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_FIGHT",
+        "galleryId": 50014,
+        "GPDNECPCFEG": 12,
+        "DCECEDOFGCI": 18,
+        "ECHJPFNPIMK": [
+          6019
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_14",
+        "levelNameTextMapHash": 3956844369,
+        "levelDescTextMapHash": 1100712345,
+        "AIEPBMFAKKJ": 404051527
+      },
+      {
+        "levelId": 33,
+        "weight": 7,
+        "FPECFFPFIBI": "LEVEL_TYPE_FIGHT",
+        "galleryId": 50015,
+        "GPDNECPCFEG": 8,
+        "DCECEDOFGCI": 12,
+        "ECHJPFNPIMK": [
+          6022
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_17",
+        "levelNameTextMapHash": 932106625,
+        "levelDescTextMapHash": 2071239017,
+        "AIEPBMFAKKJ": 1024775471
+      },
+      {
+        "levelId": 34,
+        "weight": 7,
+        "FPECFFPFIBI": "LEVEL_TYPE_FIGHT",
+        "galleryId": 50016,
+        "GPDNECPCFEG": 8,
+        "DCECEDOFGCI": 10,
+        "ECHJPFNPIMK": [
+          6037
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_18",
+        "levelNameTextMapHash": 3714353521,
+        "levelDescTextMapHash": 2583367865,
+        "AIEPBMFAKKJ": 1695649351
+      },
+      {
+        "levelId": 35,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50017,
+        "GPDNECPCFEG": 130,
+        "DCECEDOFGCI": 440,
+        "ECHJPFNPIMK": [
+          6060
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_19",
+        "levelNameTextMapHash": 1878469313,
+        "levelDescTextMapHash": 3566541089,
+        "AIEPBMFAKKJ": 1044916407
+      },
+      {
+        "levelId": 36,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50018,
+        "GPDNECPCFEG": 100,
+        "DCECEDOFGCI": 380,
+        "ECHJPFNPIMK": [
+          6029
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_20",
+        "levelNameTextMapHash": 3444318025,
+        "levelDescTextMapHash": 1409582401,
+        "AIEPBMFAKKJ": 2284787495
+      },
+      {
+        "levelId": 37,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50019,
+        "GPDNECPCFEG": 90,
+        "DCECEDOFGCI": 260,
+        "ECHJPFNPIMK": [
+          6061
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_21",
+        "levelNameTextMapHash": 972750937,
+        "levelDescTextMapHash": 2125912353,
+        "AIEPBMFAKKJ": 3547506599
+      },
+      {
+        "levelId": 38,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50020,
+        "GPDNECPCFEG": 80,
+        "DCECEDOFGCI": 230,
+        "ECHJPFNPIMK": [
+          6067
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_22",
+        "levelNameTextMapHash": 1111668785,
+        "levelDescTextMapHash": 2303939305,
+        "AIEPBMFAKKJ": 2356489303
+      },
+      {
+        "levelId": 39,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50021,
+        "GPDNECPCFEG": 250,
+        "DCECEDOFGCI": 500,
+        "ECHJPFNPIMK": [
+          6058
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_23",
+        "levelNameTextMapHash": 1609907761,
+        "levelDescTextMapHash": 3347287137,
+        "AIEPBMFAKKJ": 2201925447
+      },
+      {
+        "levelId": 40,
+        "weight": 10,
+        "FPECFFPFIBI": "LEVEL_TYPE_AMUSEMENT",
+        "galleryId": 50022,
+        "GPDNECPCFEG": 35,
+        "DCECEDOFGCI": 70,
+        "ECHJPFNPIMK": [
+          6050
+        ],
+        "MHJIINPADFF": "UI_Activity_CharAmusement_24",
+        "levelNameTextMapHash": 2280573529,
+        "levelDescTextMapHash": 774706113,
+        "AIEPBMFAKKJ": 1210798583
+      }
+    ]
+  },
+  "conditions": [
+    {
+      "condId": 2023001,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            39604
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH_ALLOW_QUICK_OPEN",
+          "param": [
+            302617,
+            1012214,
+            1202405
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023002,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011417
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023003,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            6
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011515
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023004,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011206
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023005,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011417
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023006,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011515
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023007,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            6
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011908
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023008,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023009,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            38
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023101,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011515
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023102,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352701
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023103,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            6
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352701
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_PASS_TARGET_SHOOTING_LEVEL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023104,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            8
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352701
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_PASS_TARGET_SHOOTING_LEVEL",
+          "param": [
+            2
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023105,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            8
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352701
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_PASS_TARGET_SHOOTING_LEVEL",
+          "param": [
+            3
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023201,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011515
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023202,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352601
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023203,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            6
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352601
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023204,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            8
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352601
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023205,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            8
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352601
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023206,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            8
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352601
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011908
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023301,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011515
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023302,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352901
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023303,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352901
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023304,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            6
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352901
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023305,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            8
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352901
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023306,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            8
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352901
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023401,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011515
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023402,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352801
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023403,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352801
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_PASS_SHUFFLE_BOARD_LEVEL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023404,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            6
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352801
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_PASS_SHUFFLE_BOARD_LEVEL",
+          "param": [
+            2
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023405,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            6
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352801
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_PASS_SHUFFLE_BOARD_LEVEL",
+          "param": [
+            3
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023406,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            8
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352801
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_PASS_SHUFFLE_BOARD_LEVEL",
+          "param": [
+            4
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023407,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            8
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352801
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_PASS_SHUFFLE_BOARD_LEVEL",
+          "param": [
+            5
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023408,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            8
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352801
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_PASS_SHUFFLE_BOARD_LEVEL",
+          "param": [
+            6
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023409,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            8
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            7352801
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_PASS_SHUFFLE_BOARD_LEVEL",
+          "param": [
+            7
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023501,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023502,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011314
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023503,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011501
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023504,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011602
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023505,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011402
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023506,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011514
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023507,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011908
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    },
+    {
+      "condId": 2023508,
+      "condComb": "LOGIC_AND",
+      "cond": [
+        {
+          "type": "NEW_ACTIVITY_COND_DAYS_GREAT_EQUAL",
+          "param": [
+            1
+          ]
+        },
+        {
+          "type": "NEW_ACTIVITY_COND_QUEST_FINISH",
+          "param": [
+            4011417
+          ]
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        },
+        {
+          "param": []
+        }
+      ]
+    }
+  ]
+}

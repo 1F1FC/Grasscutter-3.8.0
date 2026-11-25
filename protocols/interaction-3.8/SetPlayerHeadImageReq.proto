@@ -1,0 +1,7 @@
+// Native 3.8 NICKHEEEMNB; CMDID 9572
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetPlayerHeadImageReqOuterClass";
+message SetPlayerHeadImageReq {
+  uint32 avatar_id = 8; // BBFBBPAGLLC
+}

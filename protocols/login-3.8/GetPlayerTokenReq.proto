@@ -1,0 +1,39 @@
+// Integrated 3.8 schema. Native field numbers/types are preserved.
+// No proto package: existing Grasscutter descriptors reference unqualified message names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetPlayerTokenReqOuterClass";
+
+// Native type IILBBGICFMF; native CMDID 6929
+// Semantic name candidate: GetPlayerTokenReq
+message GetPlayerTokenReq {
+  string IGGOENICLCO = 1;
+  uint32 JPFHJIJPAFO = 2;
+  // Reviewed native field name; native backing field FPNNHFHNOKE
+  uint32 account_type = 3;
+  // Field-name candidate; native backing field EEKAENDGHIG
+  uint32 uid = 4;
+  string CDBBKDEKPKL = 5;
+  string KKFEIPDHOIN = 6;
+  // Reviewed native field name; native backing field BLKABBOGHMI
+  string account_token = 7;
+  // Reviewed native field name; native backing field BACGJBDHFAA
+  string account_uid = 8;
+  string AKOMLOBLKNB = 9;
+  // Field-name candidate; native backing field DAEEFCKEEDP
+  string online_id = 10;
+  string HKFMEABDFDP = 11;
+  uint32 FBOKBLJMPMC = 12;
+  uint32 NPLGHGGAHHG = 13;
+  bool OLNFKDKJMKL = 14;
+  // Field-name candidate; native backing field CPADKGJMEDD
+  uint32 channel_id = 15;
+  string NHMBCMIPBEE = 85;
+  uint32 MAMKGDDADAG = 128;
+  // Reviewed native field name; native backing field PNCNBPIBMOO
+  uint32 key_id = 482;
+  uint32 INPEBOOKNPL = 919;
+  string GNONKOBCLAL = 1140;
+  // Reviewed native field name; native backing field KBBICLDLLJP
+  string client_rand_key = 1857;
+}

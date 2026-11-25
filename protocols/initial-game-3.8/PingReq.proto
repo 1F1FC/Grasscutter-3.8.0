@@ -1,0 +1,12 @@
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PingReqOuterClass";
+
+// Native BLHGIKAHJPJ, CMDID 24845. Recovered from the 3.8 native writer.
+message PingReq {
+  bytes sc_data = 1;           // OPAMGDMKGGJ
+  float ue_time = 7;           // BMOCDJJCJKK; UnityEngine.Time.get_time
+  double total_tick_time = 10; // KMLDKOHDEHC
+  uint32 client_time = 11;     // IMKLCLGCMCN; clock helper result
+  uint32 seq = 13;             // EABCBCMMCBG; explicit sequence argument
+}

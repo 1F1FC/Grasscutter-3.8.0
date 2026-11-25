@@ -1,0 +1,7 @@
+// Native 3.8 KHLJFMFBDIM; CMDID 23394
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PersonalSceneJumpReqOuterClass";
+message PersonalSceneJumpReq {
+  uint32 point_id = 6; // CKMJLILKJPF
+}

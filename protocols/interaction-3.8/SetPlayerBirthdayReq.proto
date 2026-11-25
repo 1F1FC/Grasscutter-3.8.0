@@ -1,0 +1,8 @@
+// Native 3.8 EBAGJFIEKPA; CMDID 26528
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetPlayerBirthdayReqOuterClass";
+import "Birthday.proto";
+message SetPlayerBirthdayReq {
+  Birthday birthday = 11; // NHMBCMIPBEE
+}

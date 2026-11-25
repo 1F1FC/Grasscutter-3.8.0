@@ -1,0 +1,10 @@
+// Native 3.8 GNICKIGLDLC; CMDID 2132.
+// The time getter feeds LevelTimeManager.SetInternalTimeOfDay through DDKKKDIFBHC.PGKFJKCPNBG.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PlayerGameTimeNotifyOuterClass";
+message PlayerGameTimeNotify {
+  uint32 game_time = 1; // LPDBJLOPBCH; LCJPCNOFONJ -> offset 0x20.
+  uint32 uid = 5; // EEKAENDGHIG; EAJMHBADMMH -> offset 0x1c.
+  bool is_home = 6; // NKLPCDLLCJE; NOJNCIAFPCB -> offset 0x24.
+}

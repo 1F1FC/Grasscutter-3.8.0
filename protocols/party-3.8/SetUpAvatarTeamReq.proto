@@ -1,0 +1,11 @@
+// Native 3.8 CPBOLEAPHME; CMDID 25528
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetUpAvatarTeamReqOuterClass";
+
+message SetUpAvatarTeamReq {
+  uint32 team_id = 1; // MMJPFPKBAAP
+  repeated uint64 avatar_team_guid_list = 7 [packed = true]; // IAGHMNCKOFI
+  uint64 cur_avatar_guid = 10; // EBLDDPLKBKE
+}

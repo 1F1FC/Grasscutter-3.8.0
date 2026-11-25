@@ -1,0 +1,39 @@
+// Native 3.8 COMKDBKDIPI; CMDID 0
+// Optional fields without reviewed semantics retain native names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SocialDetailOuterClass";
+import "Birthday.proto";
+import "FriendEnterHomeOption.proto";
+import "FriendOnlineState.proto";
+import "ProfilePicture.proto";
+import "SocialShowAvatarInfo.proto";
+
+message SocialDetail {
+  uint32 uid = 1; // EEKAENDGHIG
+  string nickname = 2; // EJJIKKLIDGI
+  uint32 level = 3; // EECOKMJJGKG
+  uint32 avatar_id = 4; // BBFBBPAGLLC
+  string signature = 5; // MLJJFOAMEGL
+  Birthday birthday = 6; // NHMBCMIPBEE
+  uint32 world_level = 7; // LCBHBOOODKJ
+  repeated uint32 reserved_list = 8 [packed = true]; // FJEGBHICKOF
+  FriendOnlineState online_state = 9; // AFFIIIKFGAD
+  uint32 param = 10; // MKOFGMFBKPD
+  bool is_friend = 11; // MHOBBONFDHC
+  bool is_mp_mode_available = 12; // EDCDAHPOFAM
+  string online_id = 13; // DAEEFCKEEDP
+  uint32 name_card_id = 14; // CHKEMFLNNJG
+  bool is_in_blacklist = 15; // NMFCGBLMKDF
+  bool is_chat_no_disturb = 16; // NNIIOFAIEBD
+  string remark_name = 17; // JIFDHHCDDPP
+  uint32 finish_achievement_num = 18; // ILJODCGKKHL
+  uint32 tower_floor_index = 19; // FIGAEMECHKK
+  uint32 tower_level_index = 20; // NGLBHIKJDNL
+  bool is_show_avatar = 21; // JAKABDADJNO
+  repeated SocialShowAvatarInfo show_avatar_info_list = 22 [packed = false]; // PDFEJNNLKCI
+  repeated uint32 show_name_card_id_list = 23 [packed = true]; // BDNCDAHMPEP
+  FriendEnterHomeOption friend_enter_home_option = 24; // OHHOPDCEBBJ
+  ProfilePicture profile_picture = 25; // GIPENGEJIMO
+  string ip_code = 26; // OFKNMLEPEEF
+}

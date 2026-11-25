@@ -1,0 +1,20 @@
+// Native 3.8 EHMCHEFLGON; CMDID 1049
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "AvatarDataNotifyOuterClass";
+import "AvatarInfo.proto";
+import "AvatarRenameInfo.proto";
+import "AvatarTeam.proto";
+
+message AvatarDataNotify {
+  repeated uint32 owned_flycloak_list = 1 [packed = true]; // IHGIPGCCHHP
+  repeated uint64 temp_avatar_guid_list = 2 [packed = true]; // LMMCPMMGJAJ
+  uint64 choose_avatar_guid = 4; // BPDDHNEAPEH
+  map<uint32,AvatarTeam> avatar_team_map = 8; // KBFNBNGGCBM
+  repeated uint32 owned_costume_list = 9 [packed = true]; // OEIBPLGFBFG
+  repeated uint32 backup_avatar_team_order_list = 10 [packed = true]; // AGCMHACCLHP
+  uint32 cur_avatar_team_id = 11; // MKCOEGOFGID
+  repeated AvatarInfo avatar_list = 13; // JKBDNIIKGPJ
+  repeated AvatarRenameInfo avatar_rename_list = 15; // OHMHIMLFAED
+}

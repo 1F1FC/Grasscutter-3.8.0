@@ -1,0 +1,8 @@
+// Native 3.8 MODAECBOEIG; CMDID 9139
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "GetAllUnlockNameCardRspOuterClass";
+message GetAllUnlockNameCardRsp {
+  int32 retcode = 10; // LFAMDPIJNPJ
+  repeated uint32 name_card_list = 13 [packed = true]; // BHGIPFOAOGP
+}

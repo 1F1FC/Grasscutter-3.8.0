@@ -1,0 +1,8 @@
+// Native 3.8 BJEHLPHNNGL; CMDID 319
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "WearEquipReqOuterClass";
+message WearEquipReq {
+  uint64 avatar_guid = 4; // PLCHFENJKDM
+  uint64 equip_guid = 12; // FKGHEGFJECG
+}

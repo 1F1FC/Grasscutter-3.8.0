@@ -1,0 +1,11 @@
+// Native 3.8 IPAOMFPJOMP; CMDID 7810
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "CreateVehicleReqOuterClass";
+import "Vector.proto";
+message CreateVehicleReq {
+  Vector pos = 5; // JHLFPPJEPAG
+  Vector rot = 9; // FALANJJEKJI
+  uint32 scene_point_id = 10; // MLGKIFANKKH
+  uint32 vehicle_id = 13; // GDHGMGFNLNF
+}

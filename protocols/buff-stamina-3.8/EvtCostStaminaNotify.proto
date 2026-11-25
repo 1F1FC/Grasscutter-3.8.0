@@ -1,0 +1,8 @@
+// Exact 3.8 native NKOGFJCACOE; opcode 2535
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "EvtCostStaminaNotifyOuterClass";
+message EvtCostStaminaNotify {
+float cost_stamina = 11;
+uint32 skill_id = 14;
+}

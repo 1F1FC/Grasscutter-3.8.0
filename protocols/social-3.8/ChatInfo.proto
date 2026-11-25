@@ -1,0 +1,26 @@
+// Native 3.8 JCEGOBICCPB; CMDID 0
+// Optional fields without reviewed semantics retain native names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ChatInfoOuterClass";
+
+message ChatInfo {
+  uint32 sequence = 2; // MJBOMEAKHGO
+  uint32 time = 3; // ENBBOGKBJMP
+  uint32 to_uid = 5; // CMADDJNODOK
+  uint32 uid = 12; // EEKAENDGHIG
+  bool is_read = 15; // JAICPOHHJAE
+  oneof content {
+    string text = 161; // Text
+    ChatInfo.SystemHint system_hint = 597; // SystemHint
+    uint32 icon = 1892; // Icon
+  }
+  message SystemHint {
+    uint32 type = 1; // CCGNENAPEAO
+  }
+  enum SystemHintType {
+    SYSTEM_HINT_TYPE_CHAT_NONE = 0;
+    SYSTEM_HINT_TYPE_CHAT_ENTER_WORLD = 1;
+    SYSTEM_HINT_TYPE_CHAT_LEAVE_WORLD = 2;
+  }
+}

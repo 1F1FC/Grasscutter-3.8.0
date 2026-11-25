@@ -1,0 +1,11 @@
+// Native 3.8 AIMBNOGLHPJ; CMDID 23233
+// Optional fields without reviewed semantics retain native names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PullPrivateChatRspOuterClass";
+import "ChatInfo.proto";
+
+message PullPrivateChatRsp {
+  int32 retcode = 7; // LFAMDPIJNPJ
+  repeated ChatInfo chat_info = 13 [packed = false]; // IGCDEJDAAFL
+}

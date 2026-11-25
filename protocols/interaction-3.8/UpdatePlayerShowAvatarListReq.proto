@@ -1,0 +1,8 @@
+// Native 3.8 IAOKCCLGOBK; CMDID 23346
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "UpdatePlayerShowAvatarListReqOuterClass";
+message UpdatePlayerShowAvatarListReq {
+  repeated uint32 show_avatar_id_list = 1 [packed = true]; // NBFMFNMNNMB
+  bool is_show_avatar = 6; // JAKABDADJNO
+}

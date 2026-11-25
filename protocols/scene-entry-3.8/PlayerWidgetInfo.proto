@@ -1,0 +1,11 @@
+// Native 3.8 DOHDDBGALEJ; CMDID 0
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PlayerWidgetInfoOuterClass";
+import "WidgetSlotData.proto";
+
+message PlayerWidgetInfo {
+  uint32 uid = 6; // EEKAENDGHIG
+  repeated WidgetSlotData slot_list = 7 [packed = false]; // NOGOCDOEMAA
+}

@@ -1,0 +1,10 @@
+// Native 3.8 CIHODJGHNGI; CMDID 23550
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "WidgetSlotChangeNotifyOuterClass";
+import "WidgetSlotData.proto";
+import "WidgetSlotOp.proto";
+message WidgetSlotChangeNotify {
+  WidgetSlotOp op = 5; // GFAKDDKCFIA
+  WidgetSlotData slot = 8; // BFLBFELJAFG
+}

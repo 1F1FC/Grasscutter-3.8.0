@@ -1,0 +1,11 @@
+// Native 3.8 JMFPMLDOHJP; CMDID 0
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "CityInfoOuterClass";
+
+message CityInfo {
+  uint32 crystal_num = 3; // GHOAJHELPMD
+  uint32 level = 5; // EECOKMJJGKG
+  uint32 city_id = 8; // EPKMKDFNKNN
+}

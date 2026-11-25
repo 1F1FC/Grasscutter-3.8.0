@@ -1,0 +1,32 @@
+// Native MCMKCLANKDD/KODLBDMHEMD/AEGFLKDADJG/MAOBLGCJPCH.
+// Shared native activity fields and the verified Penumbra detail graph.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "FeatureActivity38Proto";
+import "PenumbraActivity38.proto";
+message FeatureActivityWatcherInfo {
+  bool is_taken_reward = 4;
+  uint32 total_progress = 6;
+  uint32 watcher_id = 9;
+  uint32 cur_progress = 11;
+}
+message FeatureActivityInfo {
+  repeated uint32 meet_cond_list = 3; // GKLGKLIBDLC -> native satisfied-condition HashSet.
+  repeated FeatureActivityWatcherInfo watcher_info_list = 2;
+  uint32 schedule_id = 4;
+  bool is_finished = 7;
+  uint32 begin_time = 10;
+  uint32 end_time = 11;
+  uint32 activity_id = 15;
+  uint32 activity_type = 9; // GGPKENKOAAM; ANIPCMAPHJJ is used by native lookup-by-type.
+  bool is_quick_open = 1516; // NPNCHAOJBHF; UI OPKCMGELHMB
+  uint32 first_day_start_time = 1479; // FFELALNLHAE; native GCFHBEDOICG/day calculation.
+  NativeKCKOPKHPEKJ penumbra_info = 948; // Verified native activity-detail oneof case.
+}
+message FeatureGetActivityInfoRsp {
+  int32 retcode = 2;
+  repeated FeatureActivityInfo activity_info_list = 13;
+}
+message FeatureActivityInfoNotify {
+  FeatureActivityInfo activity_info = 15;
+}

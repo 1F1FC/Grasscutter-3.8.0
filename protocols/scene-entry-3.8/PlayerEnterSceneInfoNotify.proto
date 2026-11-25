@@ -1,0 +1,16 @@
+// Native 3.8 ELFALMKGDLK; CMDID 2563
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PlayerEnterSceneInfoNotifyOuterClass";
+import "AvatarEnterSceneInfo.proto";
+import "MPLevelEntityInfo.proto";
+import "TeamEnterSceneInfo.proto";
+
+message PlayerEnterSceneInfoNotify {
+  MPLevelEntityInfo mp_level_entity_info = 1; // AOBOECJMCDC
+  uint32 enter_scene_token = 2; // CCECMDAGENP
+  repeated AvatarEnterSceneInfo avatar_enter_info = 10; // JKCOAIPPMNO
+  uint32 cur_avatar_entity_id = 11; // OIGAFIIKOGG
+  TeamEnterSceneInfo team_enter_info = 13; // NBOLOMGHIMF
+}

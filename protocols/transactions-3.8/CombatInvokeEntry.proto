@@ -1,0 +1,11 @@
+// Native 3.8 NPNMOPFMKPE; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "CombatInvokeEntryOuterClass";
+import "CombatTypeArgument.proto";
+import "ForwardType.proto";
+message CombatInvokeEntry {
+  bytes combat_data = 1; // CHBPCHHGDBP
+  CombatTypeArgument argument_type = 4; // AKEBFKMFHCJ
+  ForwardType forward_type = 12; // NKEFLHKDBPE
+}

@@ -1,0 +1,11 @@
+// Native 3.8 KDOGBDDKLDG; CMDID 28698
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetOpenStateRspOuterClass";
+
+message SetOpenStateRsp {
+  uint32 key = 1; // KKELPGNHEPF
+  int32 retcode = 6; // LFAMDPIJNPJ
+  uint32 value = 13; // DNEEGGFCLGO
+}

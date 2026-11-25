@@ -1,0 +1,8 @@
+// Native 3.8 OGNIGDCLOPN; CMDID 4658
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "FinishedParentQuestNotifyOuterClass";
+import "ParentQuest.proto";
+message FinishedParentQuestNotify {
+  repeated ParentQuest parent_quest_list = 15 [packed = false]; // EBPIKCNPKPC
+}

@@ -1,0 +1,13 @@
+// Native 3.8 ALKKKAANPAJ; CMDID 553
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "WorldPlayerInfoNotifyOuterClass";
+import "OnlinePlayerInfo.proto";
+import "PlayerWidgetInfo.proto";
+
+message WorldPlayerInfoNotify {
+  repeated OnlinePlayerInfo player_info_list = 4 [packed = false]; // ADHAABDPCLH
+  repeated uint32 player_uid_list = 7 [packed = true]; // HPGDHMMAOME
+  repeated PlayerWidgetInfo player_widget_info_list = 13 [packed = false]; // JKANLNPLIKG
+}

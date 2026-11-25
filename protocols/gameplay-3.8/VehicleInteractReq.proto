@@ -1,0 +1,11 @@
+// Native 3.8 JOJPAHNLCHE; CMDID 25675
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "VehicleInteractReqOuterClass";
+import "VehicleInteractType.proto";
+message VehicleInteractReq {
+  uint32 entity_id = 1; // OOCHGFDKOBG
+  VehicleInteractType interact_type = 5; // MDOPCFLOGGP
+  bool NKHNKOHCCHJ = 8; // KBNFJPCENGB
+  uint32 pos = 14; // JHLFPPJEPAG
+}

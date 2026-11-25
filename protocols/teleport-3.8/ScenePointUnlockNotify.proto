@@ -1,0 +1,13 @@
+// Native 3.8 LAPMCJOGPEB; CMDID 20074
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ScenePointUnlockNotifyOuterClass";
+
+message ScenePointUnlockNotify {
+  uint32 scene_id = 2; // BEODPIGBOJB
+  repeated uint32 hide_point_list = 3 [packed = true]; // BMCFOHEEDKK
+  repeated uint32 locked_point_list = 5 [packed = true]; // JFBODAEOCON
+  repeated uint32 unhide_point_list = 8 [packed = true]; // DJCDCBNOLBN
+  repeated uint32 point_list = 15 [packed = true]; // HJPJMJHPMME
+}

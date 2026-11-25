@@ -1,0 +1,12 @@
+// Native 3.8 IKDLMIMEHIP; CMDID 27549
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetWidgetSlotRspOuterClass";
+import "WidgetSlotOp.proto";
+import "WidgetSlotTag.proto";
+message SetWidgetSlotRsp {
+  uint32 material_id = 5; // AMAEBLNCPMP
+  int32 retcode = 8; // LFAMDPIJNPJ
+  repeated WidgetSlotTag tag_list = 9 [packed = true]; // KHLACJHHNMD
+  WidgetSlotOp op = 12; // GFAKDDKCFIA
+}

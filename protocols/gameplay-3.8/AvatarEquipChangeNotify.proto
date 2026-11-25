@@ -1,0 +1,14 @@
+// Native 3.8 JPMIJLLHJID; CMDID 812
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "AvatarEquipChangeNotifyOuterClass";
+import "SceneReliquaryInfo.proto";
+import "SceneWeaponInfo.proto";
+message AvatarEquipChangeNotify {
+  uint32 item_id = 3; // HFIKHDGAAOO
+  SceneWeaponInfo weapon = 5; // GKPODPPBLJG
+  uint64 equip_guid = 7; // FKGHEGFJECG
+  SceneReliquaryInfo reliquary = 13; // IEEFEBKOEMA
+  uint64 avatar_guid = 14; // PLCHFENJKDM
+  uint32 equip_type = 15; // CBPNCGNKNFJ
+}

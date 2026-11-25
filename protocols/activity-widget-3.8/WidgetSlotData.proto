@@ -1,0 +1,11 @@
+// Native 3.8 ICAAFMBIEHM; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "WidgetSlotDataOuterClass";
+import "WidgetSlotTag.proto";
+message WidgetSlotData {
+  uint32 material_id = 8; // AMAEBLNCPMP
+  WidgetSlotTag tag = 10; // CIFLGEIDOKB
+  uint32 cd_over_time = 12; // OGCEALBLALJ
+  bool is_active = 14; // LJMFCBMGHIA
+}

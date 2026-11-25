@@ -1,0 +1,11 @@
+// Native 3.8 KLNDHCPKEPP; CMDID 26353
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SetWidgetSlotReqOuterClass";
+import "WidgetSlotOp.proto";
+import "WidgetSlotTag.proto";
+message SetWidgetSlotReq {
+  uint32 material_id = 2; // AMAEBLNCPMP
+  WidgetSlotOp op = 3; // GFAKDDKCFIA
+  repeated WidgetSlotTag tag_list = 9 [packed = true]; // KHLACJHHNMD
+}

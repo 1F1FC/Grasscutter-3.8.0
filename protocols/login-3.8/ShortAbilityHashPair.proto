@@ -1,0 +1,12 @@
+// Integrated 3.8 schema. Native field numbers/types are preserved.
+// No proto package: existing Grasscutter descriptors reference unqualified message names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ShortAbilityHashPairOuterClass";
+
+// Native type GBBPMEFFJNG; native CMDID 0
+// Semantic name candidate: ShortAbilityHashPair
+message ShortAbilityHashPair {
+  sfixed32 EAPDCJENNKE = 4;
+  sfixed32 LIACJBMCMNO = 6;
+}

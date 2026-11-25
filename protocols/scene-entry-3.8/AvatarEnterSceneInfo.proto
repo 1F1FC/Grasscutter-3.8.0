@@ -1,0 +1,18 @@
+// Native 3.8 GPBAFKKBAEN; CMDID 0
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "AvatarEnterSceneInfoOuterClass";
+import "AbilitySyncStateInfo.proto";
+import "ServerBuff.proto";
+
+message AvatarEnterSceneInfo {
+  repeated uint32 buff_id_list = 3 [packed = true]; // CEDGKHEGFJF
+  uint32 weapon_entity_id = 6; // AHGPDNBCGFM
+  AbilitySyncStateInfo CDAIEJOFOIK = 7; // CDAIEJOFOIK
+  uint64 weapon_guid = 8; // DNLMNJGBIPP
+  uint64 avatar_guid = 11; // PLCHFENJKDM
+  AbilitySyncStateInfo HMEMIDKLDMG = 12; // HMEMIDKLDMG
+  uint32 avatar_entity_id = 13; // AJCCGJKNDDB
+  repeated ServerBuff server_buff_list = 15 [packed = false]; // KKJNFCBAGAB
+}

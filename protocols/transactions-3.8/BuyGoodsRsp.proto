@@ -1,0 +1,12 @@
+// Native 3.8 BKLLCEBMFIL; CMDID 5834
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "BuyGoodsRspOuterClass";
+import "ShopGoods.proto";
+message BuyGoodsRsp {
+  uint32 shop_type = 1; // IOGFPGBOBOC
+  ShopGoods goods = 2; // FNELOMOHPJO
+  uint32 buy_count = 9; // MINJEICDKLJ
+  repeated ShopGoods goods_list = 13 [packed = false]; // BBLCJMPMHCF
+  int32 retcode = 14; // LFAMDPIJNPJ
+}

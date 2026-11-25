@@ -1,0 +1,27 @@
+// Native 3.8 NJMPJEJNCGN; CMDID 29579
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PlayerEnterSceneNotifyOuterClass";
+import "EnterType.proto";
+import "Vector.proto";
+
+message PlayerEnterSceneNotify {
+  uint32 dungeon_id = 1; // JEDEPLFADIL
+  bool HDBNLPHIKEC = 2; // HDBNLPHIKEC
+  uint64 scene_begin_time = 3; // MIFCGPILJCP
+  uint32 world_level = 4; // LCBHBOOODKJ
+  repeated uint32 scene_tag_id_list = 5 [packed = true]; // EIDHOMOPGCA
+  Vector prev_pos = 8; // ODHIKFMMDKJ
+  uint32 enter_scene_token = 9; // CCECMDAGENP
+  uint32 scene_id = 10; // BEODPIGBOJB
+  Vector pos = 12; // JHLFPPJEPAG
+  uint32 target_uid = 13; // JBMAHHKPGEG
+  uint32 prev_scene_id = 14; // IIMKLAPHKID
+  EnterType type = 15; // CCGNENAPEAO
+  uint32 AKADKFGFNMM = 460; // AKADKFGFNMM
+  string scene_transaction = 796; // FNNJLMNMPPC
+  uint32 IGEEFAMCICL = 981; // IGEEFAMCICL
+  bool KKKEHGONFAJ = 984; // KKKEHGONFAJ
+  uint32 MIACMMPNHNG = 1085; // MIACMMPNHNG
+}

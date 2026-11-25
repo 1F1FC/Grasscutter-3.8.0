@@ -1,0 +1,12 @@
+// Native 3.8 MHFFEELFGEE; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "EntityMoveInfoOuterClass";
+import "MotionInfo.proto";
+message EntityMoveInfo {
+  uint32 entity_id = 1; // OOCHGFDKOBG
+  MotionInfo motion_info = 2; // PFKNIJHHCOE
+  uint32 scene_time = 3; // AEPMEAMFIOK
+  uint32 reliable_seq = 4; // IODHJJJFBCG
+  bool is_reliable = 5; // OBFEJEBIOEA
+}

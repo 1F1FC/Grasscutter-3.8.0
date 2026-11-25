@@ -1,0 +1,8 @@
+// Native 3.8 JILFHBBCPCK; CMDID 0
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "UnionCmdOuterClass";
+message UnionCmd {
+  uint32 message_id = 7; // BIKFLGFGKOJ
+  bytes body = 14; // EJKMIFDLBCH
+}

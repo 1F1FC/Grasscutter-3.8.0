@@ -1,0 +1,9 @@
+// Native 3.8 KNLHOPBPIAD; CMDID 8740.
+// Map tag/type confirmed by native codecs in both client architectures.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "OpenStateUpdateNotifyOuterClass";
+
+message OpenStateUpdateNotify {
+  map<uint32, uint32> open_state_map = 10; // MOHBDLDAFAC
+}

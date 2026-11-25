@@ -1,0 +1,60 @@
+// Integrated 3.8 schema. Native field numbers/types are preserved.
+// No proto package: existing Grasscutter descriptors reference unqualified message names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "PlayerLoginRspOuterClass";
+import "BlockInfo.proto";
+import "FeatureBlockInfo.proto";
+import "ResVersionConfig.proto";
+import "ShortAbilityHashPair.proto";
+import "StopServerInfo.proto";
+
+// Native type PJKMOJBGFBL; native CMDID 6011
+// Semantic name candidate: PlayerLoginRsp
+message PlayerLoginRsp {
+  string GMIBPMFPPCP = 1;
+  uint32 OMDIBFCHJNL = 2;
+  // Field-name candidate; native backing field LFAMDPIJNPJ
+  int32 retcode = 3;
+  bool HNDDEFEBGCI = 4;
+  // Reviewed native field name; native backing field HGCGOEFKJBP
+  bool is_use_ability_hash = 5;
+  bytes AOMLEJOGHOL = 6;
+  uint64 KLKMAPHPKKI = 7;
+  bool DPMPFLKIBJI = 8;
+  // Field-name candidate; native backing field JBMAHHKPGEG
+  uint32 target_uid = 9;
+  // Field-name structural inference; native backing field HHIFHANAGAD
+  int32 ability_hash_code = 10;
+  uint32 OOGPGHAICMI = 11;
+  map<string,int32> DCLEDMFDLMK = 12;
+  uint32 CFMLPACNJFA = 15;
+  bool CEELNJEIPHC = 77;
+  string MMHCIEALCEG = 102;
+  // Field-name candidate; native backing field PDKLOFNNNGK
+  ResVersionConfig next_res_version_config = 187;
+  bool BDNDIAKAGCF = 193;
+  bool NHEOHBPBNIB = 252;
+  // Reviewed native field name; native backing field JBFJCKBAJLM
+  string msg = 313;
+  string HKDKLAMNOPM = 340;
+  string IGGOENICLCO = 418;
+  double KMLDKOHDEHC = 426;
+  string DHFKBMHKFLJ = 470;
+  // Field-name candidate; native backing field AABLBJFHBOG
+  string next_resource_url = 577;
+  repeated FeatureBlockInfo IHGDHEJNLNN = 598;
+  bool BMADFMAHKKM = 601;
+  string CCGHGHDAKDI = 643;
+  bytes BFDEPGDBBPA = 673;
+  StopServerInfo KNGGADMKJMN = 763;
+  string NHMBCMIPBEE = 909;
+  bool JDAKEKFJFED = 934;
+  repeated ShortAbilityHashPair FIEIFLFIALI = 1138;
+  // Field-name candidate; native backing field FFEMJEGEFID
+  ResVersionConfig res_version_config = 1308;
+  uint32 OCHCGCADBAK = 1321;
+  map<uint32,BlockInfo> EOJJIGLJAMK = 1514;
+  string DLKBKABDPAB = 1527;
+  bool HGKJODGMKAG = 1701;
+}

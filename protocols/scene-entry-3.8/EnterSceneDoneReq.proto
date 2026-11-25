@@ -1,0 +1,9 @@
+// Native 3.8 ODBNIIMMOOE; CMDID 26954
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "EnterSceneDoneReqOuterClass";
+
+message EnterSceneDoneReq {
+  uint32 enter_scene_token = 7; // CCECMDAGENP
+}

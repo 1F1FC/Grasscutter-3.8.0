@@ -1,0 +1,11 @@
+// Native 3.8 AIGAOMEPALP; CMDID 9508
+// Unmapped optional fields retain native names and are not emitted.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SceneTransToPointRspOuterClass";
+
+message SceneTransToPointRsp {
+  uint32 scene_id = 2; // BEODPIGBOJB
+  int32 retcode = 4; // LFAMDPIJNPJ
+  uint32 point_id = 12; // CKMJLILKJPF
+}

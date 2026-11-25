@@ -1,0 +1,18 @@
+// Integrated 3.8 schema. Native field numbers/types are preserved.
+// No proto package: existing Grasscutter descriptors reference unqualified message names.
+syntax = "proto3";
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "StopServerInfoOuterClass";
+
+// Native type AGIEPPENJBO; native CMDID 0
+// Semantic name candidate: StopServerInfo
+message StopServerInfo {
+  // Integration alias for LDCMDLKDLEI; unchanged four-field dispatch layout; compatibility name.
+  uint32 stop_begin_time = 1;
+  // Integration alias for CGIJFLNBBOJ; unchanged four-field dispatch layout; compatibility name.
+  uint32 stop_end_time = 2;
+  // Integration alias for HGMFLNCOOEC; unchanged four-field dispatch layout; compatibility name.
+  string url = 3;
+  // Integration alias for NHCJJLICIPH; unchanged four-field dispatch layout; compatibility name.
+  string content_msg = 4;
+}
