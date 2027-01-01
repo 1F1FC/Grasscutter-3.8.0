@@ -23,7 +23,7 @@ set "SERVER_JAR_PATH=%CUR_PATH%"
 set "DATABASE_STORAGE_PATH=%CUR_PATH%resources\Database"
 
 @rem Utility Name
-set "SERVER_JAR_NAME=grasscutter-1.6.3-game3.8.0-buff-stamina-fix-dev.jar"
+set "SERVER_JAR_NAME=grasscutter.jar"
 set PROXY_SCRIPT_NAME=proxy
 
 @rem Launch the server only by default. Manage MongoDB and the client proxy separately.
